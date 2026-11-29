@@ -4907,5 +4907,77 @@
     "mainCategory": "المتاجر",
     "subCategory": "القهوه والمحاصيل",
     "link": "https://mtjr.at/6b0b46e52ftgu3"
+  },
+  {
+    "name": "blark",
+    "code": "",
+    "image": "https://cdn.salla.sa/lEwYQ/oeG1IMhR1h8zo2RLAzXvGyMVmX6Mv7NGRU3miAUY.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأغذية",
+    "link": "https://mtjr.at/6b0c086bzonvgy"
+  },
+  {
+    "name": "Kanz",
+    "code": "",
+    "image": "https://cdn.salla.sa/EZQWGg/7jL2QdT0aE1wzWwwGH3lVr09Ojrs5qcOhspd1IEg.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "آخرى",
+    "link": "https://mtjr.at/6b0c086dechnvz"
+  },
+  {
+    "name": "النخبة الكورية للاقمشه الرجالية",
+    "code": "",
+    "image": "https://cdn.salla.sa/dPjxjd/mmCI7zWpOimfbZDxFdcJUgutVVrU1VUWqbIdx0cR.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "آخرى",
+    "link": "https://mtjr.at/6b0c086dnlh4fg"
+  },
+  {
+    "name": "متجر رقعة",
+    "code": "T5QKD",
+    "image": "https://cdn.salla.sa/mQGomG/abTmG80QXQ6uZeo2srWv2r5JeFAG3hPJp8OXNMQG.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "القهوه والمحاصيل",
+    "link": "https://mtjr.at/6aff8e57ogttiq"
+  },
+  {
+    "name": "زوايا العز ZAC",
+    "code": "WT0WY",
+    "image": "https://cdn.files.salla.network/theme/1585308949/3e6244a8-50fd-4c38-bcd2-d2d749d24bed.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "الهدايا والورود",
+    "link": "https://mtjr.at/6aff8ec21ej48c"
+  },
+  {
+    "name": "نغم",
+    "code": "CDSEF",
+    "image": "https://cdn.files.salla.network/other/610304931/b9affb12-be7b-45f5-bb41-05ae27abb0cd-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "الألعاب",
+    "link": "https://mtjr.at/6aff8eef1jxrlh"
+  },
+  {
+    "name": "GOSAN PERFUMES",
+    "code": "BJXHC",
+    "image": "https://cdn.files.salla.network/theme/567485578/4ddf4ccb-141e-44ab-9968-aa8a78f2b824.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "العطور والعود",
+    "link": "https://mtjr.at/6aff8ffd3a0w3f"
+  },
+  {
+    "name": "Sultan Perfumes",
+    "code": "TW4ZP",
+    "image": "https://cdn.files.salla.network/theme/1628596252/20687e62-d74c-4e14-9bec-82bedb3b62ca_470x500.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "العطور والعود",
+    "link": "https://mtjr.at/6aff905ez17byc"
+  },
+  {
+    "name": "بيوتي مام",
+    "code": "9CLYO",
+    "image": "https://cdn.salla.sa/AVVVZ/4EYHTi6jRr6bV0prT7jvRqupT7nUSfMozmkoFDa8.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "العناية والتجميل",
+    "link": "https://mtjr.at/6aff91fadk41u7"
   }
 ]
