@@ -4933,14 +4933,6 @@
     "link": "https://mtjr.at/6b0c086dnlh4fg"
   },
   {
-    "name": "متجر رقعة",
-    "code": "T5QKD",
-    "image": "https://cdn.salla.sa/mQGomG/abTmG80QXQ6uZeo2srWv2r5JeFAG3hPJp8OXNMQG.png",
-    "mainCategory": "المتاجر",
-    "subCategory": "القهوه والمحاصيل",
-    "link": "https://mtjr.at/6aff8e57ogttiq"
-  },
-  {
     "name": "زوايا العز ZAC",
     "code": "WT0WY",
     "image": "https://cdn.files.salla.network/theme/1585308949/3e6244a8-50fd-4c38-bcd2-d2d749d24bed.webp",
@@ -4979,5 +4971,77 @@
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
     "link": "https://mtjr.at/6aff91fadk41u7"
+  },
+  {
+    "name": "لينكون",
+    "code": "BN5NV",
+    "image": "https://cdn.salla.sa/wxBWz/Ccm9jZknPF8wlCLoYR0wRh8C5QZDSTt5h05qXzZd.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "التعليم",
+    "link": "https://mtjr.at/6aff9210ei8vio"
+  },
+  {
+    "name": "شركة الاداء الحركي",
+    "code": "DXEJ9",
+    "image": "https://cdn.salla.sa/oWOZr/CbPpmt5EBLLVPaKMoPmf8sLE1LtvI3Gn3RWNJy7c.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "التعليم",
+    "link": "https://mtjr.at/6aff9272hnjaw1"
+  },
+  {
+    "name": "مرح TV",
+    "code": "SQB5T",
+    "image": "https://cdn.salla.sa/ZYbnKZ/Yk4StE1iYUKXa7KFcOHigF4096AkF7PJNYl1wgof.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "آخرى",
+    "link": "https://mtjr.at/6aff9255lnyl8e"
+  },
+  {
+    "name": "رَقم HR",
+    "code": "AMYZE",
+    "image": "https://cdn.files.salla.network/theme/1440154459/2dd38cff-a4bc-493a-87b7-f83fe5d51f55.jpeg",
+    "mainCategory": "المتاجر",
+    "subCategory": "المجوهرات والاكسسوارات",
+    "link": "https://mtjr.at/6aff9322nuo1wf"
+  },
+  {
+    "name": "العناية الجلدية",
+    "code": "PS5X3",
+    "image": "https://cdn.salla.sa/dPPgAa/CF7IXnS3Tk3aUKo0ui2OBWIl78xE7Z75RPT43idE.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "العناية والتجميل",
+    "link": "https://mtjr.at/6aff93a1pk43tp"
+  },
+  {
+    "name": "Rimless",
+    "code": "TSQ0F",
+    "image": "https://cdn.files.salla.network/theme/1048006148/77a7d1fc-3776-4caf-b8e1-e4ad4a0e45e1-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "آخرى",
+    "link": "https://mtjr.at/6aff93e1dut7g4"
+  },
+  {
+    "name": "طفلي كنز للألعاب وتنمية المهارات",
+    "code": "J7BXX",
+    "image": "https://cdn.salla.sa/bRXPyA/Fplcznw4D1huWUrgFmuVAY24YIig8Tyyd0zZnx2I.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "الألعاب",
+    "link": "https://mtjr.at/6aff93e51wdtr4"
+  },
+  {
+    "name": "متجر ريمان",
+    "code": "W8OMZ",
+    "image": "https://cdn.salla.sa/XmzBR/xh2KxH4a9jpL0vg0iBDLAJpAa5awXmnI06Y3J6sL.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "الهدايا والورود",
+    "link": "https://mtjr.at/6aff93e5je2mb1"
+  },
+  {
+    "name": "Mentalist",
+    "code": "XMOHF",
+    "image": "https://cdn.salla.sa/onDWEr/fIp16XPiHuzwUDp2dizNPEab1OqMsBGUilu90Ygk.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "التعليم",
+    "link": "https://mtjr.at/6aff9412koo6xf"
   }
 ]
