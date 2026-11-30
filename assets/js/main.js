@@ -60,6 +60,13 @@ function buildSubButtons() {
   });
 }
 
+// شارة الخصم جنب الاسم (خصم 10% أو خصم 20 ريال، ومعها الحد الأعلى لو سلة حاطة حد)
+function badge(offer) {
+  if (!offer.discount || !offer.code) return "";
+  const cap = offer.discountCap ? ` <small>حتى ${esc(offer.discountCap)} ريال</small>` : "";
+  return `<span class="disc-badge" title="خصم للعميل بالكود">خصم ${esc(offer.discount)}${cap}</span>`;
+}
+
 function card(offer) {
   const link = offer.link || "https://judymarketing.com/";
   const img = offer.image
@@ -74,7 +81,7 @@ function card(offer) {
       <div class="app-logo">
           <a href="${esc(link)}" target="_blank" rel="noopener">${img}</a>
       </div>
-      <div class="app-name">${esc(offer.name)}</div>
+      <div class="app-name">${esc(offer.name)}${badge(offer)}</div>
       <div class="offer-code">${code}</div>
   </div>`;
 }

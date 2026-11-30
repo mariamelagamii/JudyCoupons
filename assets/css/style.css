@@ -663,6 +663,31 @@ img {
     margin-bottom: 15px;
 }
 
+/* Discount badge next to the name */
+.disc-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    margin-inline-start: 6px;
+    padding: 2px 9px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #ff8a3d, #ff4f6d);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 1.6;
+    vertical-align: middle;
+    white-space: nowrap;
+    box-shadow: 0 2px 6px rgba(255, 79, 109, 0.3);
+    position: relative;
+    z-index: 2;
+}
+.disc-badge small {
+    font-size: 10px;
+    font-weight: 600;
+    opacity: 0.9;
+}
+
 /* Code */
 .offer-code {
     display: flex;
