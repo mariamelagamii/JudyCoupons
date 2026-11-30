@@ -9010,5 +9010,32 @@
     "subCategory": "الهدايا والورود",
     "link": "https://mtjr.at/6b0cfaa8qfx23r",
     "discount": "10%"
+  },
+  {
+    "name": "S49",
+    "code": "MSOTQ",
+    "image": "https://cdn.salla.sa/RAdByD/Adap27lOTZUMA8zfb1J77VHNO2SlMJQjB7RmdYGU.jpg",
+    "mainCategory": "المتاجر",
+    "subCategory": "الطباعة والقرطاسية",
+    "link": "https://mtjr.at/6afffb43g8n79q",
+    "discount": "5%"
+  },
+  {
+    "name": "ايلي",
+    "code": "QXQBM",
+    "image": "https://cdn.salla.sa/AzvxYE/BUo8ovtgSO0VBl6csfaipY6Dgr56btFFzjiM7x4Y.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "آخرى",
+    "link": "https://mtjr.at/6b04196ai31dpo",
+    "discount": "10%"
+  },
+  {
+    "name": "متجر ريفو",
+    "code": "VWGBH",
+    "image": "https://cdn.salla.sa/dPVnry/32RdEfMiwdocLdnDuUi0Y24Pi9AWJkX6FcWbXSCe.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأزياء",
+    "link": "https://mtjr.at/6b05cd5bk02cey",
+    "discount": "5%"
   }
 ]
