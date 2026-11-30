@@ -12,7 +12,9 @@
     "image": "https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=400,height=400,onerror=redirect,format=auto/mEGGZ/RSAfOBm0aCa9rcBKe4oilKxNYWvLU5Qt0dphgyv7.png",
     "mainCategory": "المتاجر",
     "subCategory": "القهوه والمحاصيل",
-    "link": "https://beyyak.com"
+    "link": "https://beyyak.com",
+    "discount": "10%",
+    "discountCap": 50
   },
   {
     "name": "ثيم أروماتك",
@@ -36,7 +38,9 @@
     "code": "F-WAGHR",
     "image": "https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=400,height=400,onerror=redirect,format=auto/vXzzxv/B7yBgIy0wrTEhiSENDJzFoXDWuWvYKIL2png4O7l.png",
     "mainCategory": "المتاجر",
-    "subCategory": "القهوه والمحاصيل"
+    "subCategory": "القهوه والمحاصيل",
+    "discount": "10%",
+    "discountCap": 250
   },
   {
     "name": "كبسولات نباتيه",
@@ -52,7 +56,9 @@
     "image": "https://k.top4top.io/p_3950wprd51.png",
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
-    "link": "https://mtjr.at/DCnwYCVeA0"
+    "link": "https://mtjr.at/DCnwYCVeA0",
+    "discount": "10%",
+    "discountCap": 14
   },
   {
     "name": "epine rose",
@@ -68,7 +74,8 @@
     "image": "https://b.top4top.io/p_3950k41ta1.png",
     "mainCategory": "المتاجر",
     "subCategory": "التعليم",
-    "link": "https://mtjr.at/i0MH2yCeJy"
+    "link": "https://mtjr.at/i0MH2yCeJy",
+    "discount": "10%"
   },
   {
     "name": "Burgundy متجر برجندي",
@@ -76,7 +83,9 @@
     "image": "https://cdn.files.salla.network/homepage/1553138390/d10c14f7-e26a-49c5-99ce-c61ff185a003.webp",
     "mainCategory": "المتاجر",
     "subCategory": "المجوهرات والاكسسوارات",
-    "link": "https://mtjr.at/KSaJh3CF75"
+    "link": "https://mtjr.at/KSaJh3CF75",
+    "discount": "5%",
+    "discountCap": 500
   },
   {
     "name": "Black Dune OFF-ROAD",
@@ -84,7 +93,8 @@
     "image": "https://i.top4top.io/p_395095rtj1.png",
     "mainCategory": "المتاجر",
     "subCategory": "الكترونيات",
-    "link": "https://mtjr.at/94Fk-5R176"
+    "link": "https://mtjr.at/94Fk-5R176",
+    "discount": "50 ريال"
   },
   {
     "name": "عبـايات ديـنـا 🌷",
@@ -92,7 +102,9 @@
     "image": "https://d.top4top.io/p_39502tmpv1.png",
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
-    "link": "https://mtjr.at/Asz7T54znq"
+    "link": "https://mtjr.at/Asz7T54znq",
+    "discount": "20%",
+    "discountCap": 100
   },
   {
     "name": "JUDY MARKETING",
@@ -108,7 +120,8 @@
     "image": "https://h.top4top.io/p_39500yimc1.png",
     "mainCategory": "المتاجر",
     "subCategory": "الطباعة والقرطاسية",
-    "link": "https://mtjr.at/2_uSuE3CM6"
+    "link": "https://mtjr.at/2_uSuE3CM6",
+    "discount": "10 ريال"
   },
   {
     "name": "شركة حياة الآمان للكاميرات",
@@ -124,7 +137,9 @@
     "image": "https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=400,height=400,onerror=redirect,format=auto/WlryQN/qbollWYO9HpVyjPvdgBxscDWQ69vZk0zF8Ojw1eH.png",
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
-    "link": "https://mtjr.at/IrdGBCLWbK"
+    "link": "https://mtjr.at/IrdGBCLWbK",
+    "discount": "5%",
+    "discountCap": 50
   },
   {
     "name": "فوجير",
@@ -140,7 +155,8 @@
     "image": "https://cdn.files.salla.network/homepage/1869783994/9e965c2d-ab50-4937-9e33-57f41370bc54.webp",
     "mainCategory": "المتاجر",
     "subCategory": "المنتجات الرقميه والاشتراكات",
-    "link": "https://mtjr.at/D6usuOHw8D"
+    "link": "https://mtjr.at/D6usuOHw8D",
+    "discount": "5%"
   },
   {
     "name": "متجر تستاهلها",
@@ -148,7 +164,9 @@
     "image": "https://a.top4top.io/p_39508szfi1.png",
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
-    "link": "https://mtjr.at/zu6QwxAydQ"
+    "link": "https://mtjr.at/zu6QwxAydQ",
+    "discount": "3%",
+    "discountCap": 90
   },
   {
     "name": "SILVERA",
@@ -156,7 +174,8 @@
     "image": "https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=400,height=400,onerror=redirect,format=auto/qQmYxe/BBDdritdtG29LvMakbjX4nMNO40DWQMhuSH1zglx.png",
     "mainCategory": "المتاجر",
     "subCategory": "المجوهرات والاكسسوارات",
-    "link": "https://mtjr.at/if1ZQ4N6fq"
+    "link": "https://mtjr.at/if1ZQ4N6fq",
+    "discount": "15%"
   },
   {
     "name": "متجر المدائن جل الولادة",
@@ -172,7 +191,8 @@
     "image": "https://f.top4top.io/p_3950cjsct1.png",
     "mainCategory": "المتاجر",
     "subCategory": "المجوهرات والاكسسوارات",
-    "link": "https://mtjr.at/4iJk-dPJNs"
+    "link": "https://mtjr.at/4iJk-dPJNs",
+    "discount": "10%"
   },
   {
     "name": "S E Ñ O R A",
@@ -180,7 +200,9 @@
     "image": "https://j.top4top.io/p_39502f9we1.png",
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
-    "link": "https://mtjr.at/DPKIsv_blb"
+    "link": "https://mtjr.at/DPKIsv_blb",
+    "discount": "5%",
+    "discountCap": 150
   },
   {
     "name": "أثر العود",
@@ -204,7 +226,9 @@
     "image": "https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=400,height=400,onerror=redirect,format=auto/zvZZXP/O5JhA7Eq7lH4NocdPr9X6twq6Gw0hqQXLOgMvHRM.png",
     "mainCategory": "المتاجر",
     "subCategory": "التعليم",
-    "link": "https://mtjr.at/e6NHUeIE18"
+    "link": "https://mtjr.at/e6NHUeIE18",
+    "discount": "10%",
+    "discountCap": 80
   },
   {
     "name": "لامي لتعليم اللغات",
@@ -236,7 +260,9 @@
     "image": "https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=400,height=400,onerror=redirect,format=auto/PgAz/wDJJ9P5h3pccB3lct8ceWdTgVHMe98N1tkjzGYXH.jpg",
     "mainCategory": "المتاجر",
     "subCategory": "العسل والتمور",
-    "link": "https://mtjr.at/HWUZoEt5Ma"
+    "link": "https://mtjr.at/HWUZoEt5Ma",
+    "discount": "1%",
+    "discountCap": 1
   },
   {
     "name": "🦋💪CoachDem",
@@ -244,7 +270,9 @@
     "image": "https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=400,height=400,onerror=redirect,format=auto/YgXKea/6r4Xp4RZz8ehgc6XEHH5LUCwXnqi2hwNM06tIx7Y.jpg",
     "mainCategory": "المتاجر",
     "subCategory": "المنتجات الرقميه والاشتراكات",
-    "link": "https://mtjr.at/BviN5lbDcw"
+    "link": "https://mtjr.at/BviN5lbDcw",
+    "discount": "5%",
+    "discountCap": 25
   },
   {
     "name": "Elraya Store",
@@ -252,7 +280,9 @@
     "image": "https://a.top4top.io/p_3951ztwmy1.png",
     "mainCategory": "المتاجر",
     "subCategory": "الألعاب",
-    "link": "https://mtjr.at/Y3C0N7ZCtM"
+    "link": "https://mtjr.at/Y3C0N7ZCtM",
+    "discount": "1%",
+    "discountCap": 100
   },
   {
     "name": "الكنز",
@@ -260,7 +290,9 @@
     "image": "https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=400,height=400,onerror=redirect,format=auto/BrZlKD/9DbKMQq2lTun3OuhXIQBmQEqvx5oukCOsSPGV4O5.png",
     "mainCategory": "المتاجر",
     "subCategory": "التعليم",
-    "link": "https://mtjr.at/ZC2uu_jdwE"
+    "link": "https://mtjr.at/ZC2uu_jdwE",
+    "discount": "5%",
+    "discountCap": 10
   },
   {
     "name": "Rawahl",
@@ -268,7 +300,9 @@
     "image": "https://cdn.files.salla.network/theme/836888512/2ebd73c4-844b-40cc-8a7f-28b148caef31-original.webp",
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
-    "link": "https://mtjr.at/FZM2rVRNhO"
+    "link": "https://mtjr.at/FZM2rVRNhO",
+    "discount": "5%",
+    "discountCap": 5
   },
   {
     "name": "N-ABAYA",
@@ -276,7 +310,9 @@
     "image": "https://g.top4top.io/p_3951ahr4b1.png",
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
-    "link": "https://mtjr.at/mCBqfMCTKI"
+    "link": "https://mtjr.at/mCBqfMCTKI",
+    "discount": "10%",
+    "discountCap": 10
   },
   {
     "name": "NUTRISMARTER نيوتريسمارتر",
@@ -284,7 +320,8 @@
     "image": "https://l.top4top.io/p_39519c1lr1.png",
     "mainCategory": "المتاجر",
     "subCategory": "الصحة والعيادات",
-    "link": "https://mtjr.at/oM8y23eCjN"
+    "link": "https://mtjr.at/oM8y23eCjN",
+    "discount": "5%"
   },
   {
     "name": "GSQ Store",
@@ -292,7 +329,9 @@
     "image": "https://cdn.files.salla.network/homepage/2099434498/9e752477-3a5d-4d66-8220-2f0fc662610a_900x900.webp",
     "mainCategory": "المتاجر",
     "subCategory": "المنتجات الرقميه والاشتراكات",
-    "link": "https://mtjr.at/Vl6yaKgW8t"
+    "link": "https://mtjr.at/Vl6yaKgW8t",
+    "discount": "10%",
+    "discountCap": 7
   },
   {
     "name": "بوتيك حورية HORIA BOUTIQUE",
@@ -300,7 +339,8 @@
     "image": "https://cdn.files.salla.network/theme/1755160065/9d3ce3b7-f721-45ac-b16e-e60907f2f017_500x500.png",
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
-    "link": "https://mtjr.at/LegOK6tYeC"
+    "link": "https://mtjr.at/LegOK6tYeC",
+    "discount": "5 ريال"
   },
   {
     "name": "لوت ستيشن LootStation",
@@ -308,7 +348,9 @@
     "image": "https://h.top4top.io/p_3951iipj31.png",
     "mainCategory": "المتاجر",
     "subCategory": "المنتجات الرقميه والاشتراكات",
-    "link": "https://mtjr.at/q-n0k6mZ-1"
+    "link": "https://mtjr.at/q-n0k6mZ-1",
+    "discount": "5%",
+    "discountCap": 50
   },
   {
     "name": "استشوار الفوليوم من ريبون - لون بينك - 1200 واط",
@@ -324,7 +366,9 @@
     "image": "https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=400,height=400,onerror=redirect,format=auto/RxEXv/cqKmUeXcElrKkTkbZKdkel2xX6n2EQDVABr2GD7Q.png",
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
-    "link": "https://mtjr.at/ekwvQp7_Fc"
+    "link": "https://mtjr.at/ekwvQp7_Fc",
+    "discount": "2%",
+    "discountCap": 100
   },
   {
     "name": "Chemira-fit®|Sportswear متجر الوحش",
@@ -332,7 +376,9 @@
     "image": "https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=400,height=400,onerror=redirect,format=auto/aeyWWX/dvCfsOWILJ8OSOIUAeCKNB9diXgDsCUe9uFzWnCw.png",
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
-    "link": "https://mtjr.at/WafFXW04ea"
+    "link": "https://mtjr.at/WafFXW04ea",
+    "discount": "10%",
+    "discountCap": 100
   },
   {
     "name": "سهل للعطور",
@@ -340,7 +386,8 @@
     "image": "https://l.top4top.io/p_3951zs4ck1.png",
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
-    "link": "https://mtjr.at/dl8ldzBjs4"
+    "link": "https://mtjr.at/dl8ldzBjs4",
+    "discount": "5%"
   },
   {
     "name": "AuraGlow",
@@ -348,7 +395,9 @@
     "image": "https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=400,height=400,onerror=redirect,format=auto/QdGgQW/BBwJpMO9WWnPy9TzSpJYWXQFiEf7VPFCEWbO3hkX.jpg",
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
-    "link": "https://mtjr.at/UH5yuPRIBt"
+    "link": "https://mtjr.at/UH5yuPRIBt",
+    "discount": "15%",
+    "discountCap": 45
   },
   {
     "name": "الموند هير للعناية بالشعر | Almond Hair",
@@ -356,7 +405,9 @@
     "image": "https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=400,height=400,onerror=redirect,format=auto/YgXeYq/EvWXIXhx2z17wAvZ6keRyHDwuuZl4QLJvrwE1hzw.png",
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
-    "link": "https://mtjr.at/_9AtT76J7g"
+    "link": "https://mtjr.at/_9AtT76J7g",
+    "discount": "5%",
+    "discountCap": 200
   },
   {
     "name": "أوبرا فاشن",
@@ -364,7 +415,9 @@
     "image": "https://cdn.files.salla.network/homepage/691019786/db700db4-e9ef-48cc-8d25-8562965e666f-original.webp",
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
-    "link": "https://mtjr.at/ZaYIsYAlfx"
+    "link": "https://mtjr.at/ZaYIsYAlfx",
+    "discount": "10%",
+    "discountCap": 100
   },
   {
     "name": "متجر بنتي معمول و كليجا | Maamoul",
@@ -372,7 +425,8 @@
     "image": "https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=400,height=400,onerror=redirect,format=auto/ZYvvD/XPr8h5ip548zsIIYDKfVLXBMZSMsaa7hrjTa5O4A.png",
     "mainCategory": "المتاجر",
     "subCategory": "الأغذية",
-    "link": "https://mtjr.at/w1OIa1LEqj"
+    "link": "https://mtjr.at/w1OIa1LEqj",
+    "discount": "15%"
   },
   {
     "name": "العجائب",
@@ -380,7 +434,9 @@
     "image": "https://g.top4top.io/p_39514yper1.png",
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
-    "link": "https://mtjr.at/uR2KPb0HIM"
+    "link": "https://mtjr.at/uR2KPb0HIM",
+    "discount": "5%",
+    "discountCap": 100
   },
   {
     "name": "مركز راحة الظهر",
@@ -388,7 +444,9 @@
     "image": "https://b.top4top.io/p_3951lwl371.png",
     "mainCategory": "المتاجر",
     "subCategory": "الكترونيات",
-    "link": "https://mtjr.at/LiR5ks0AL7"
+    "link": "https://mtjr.at/LiR5ks0AL7",
+    "discount": "5%",
+    "discountCap": 10
   },
   {
     "name": "رسيفر أردني أو لبناني مع باقة بريموم + اشتراك سنة",
