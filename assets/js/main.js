@@ -60,11 +60,10 @@ function buildSubButtons() {
   });
 }
 
-// شارة الخصم جنب الاسم (خصم 10% أو خصم 20 ريال، ومعها الحد الأعلى لو سلة حاطة حد)
+// شارة الخصم جنب الاسم: النسبة بس (خصم 10%)، بدون الحد الأعلى (طلبها 2026-11-30)
 function badge(offer) {
   if (!offer.discount || !offer.code) return "";
-  const cap = offer.discountCap ? ` <small>حتى ${esc(offer.discountCap)} ريال</small>` : "";
-  return `<span class="disc-badge" title="خصم للعميل بالكود">خصم ${esc(offer.discount)}${cap}</span>`;
+  return `<span class="disc-badge" title="خصم للعميل بالكود">خصم ${esc(offer.discount)}</span>`;
 }
 
 function card(offer) {

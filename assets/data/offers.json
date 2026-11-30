@@ -13,8 +13,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "القهوه والمحاصيل",
     "link": "https://beyyak.com",
-    "discount": "10%",
-    "discountCap": 50
+    "discount": "10%"
   },
   {
     "name": "ثيم أروماتك",
@@ -39,8 +38,7 @@
     "image": "https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=400,height=400,onerror=redirect,format=auto/vXzzxv/B7yBgIy0wrTEhiSENDJzFoXDWuWvYKIL2png4O7l.png",
     "mainCategory": "المتاجر",
     "subCategory": "القهوه والمحاصيل",
-    "discount": "10%",
-    "discountCap": 250
+    "discount": "10%"
   },
   {
     "name": "كبسولات نباتيه",
@@ -57,8 +55,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/DCnwYCVeA0",
-    "discount": "10%",
-    "discountCap": 14
+    "discount": "10%"
   },
   {
     "name": "epine rose",
@@ -84,8 +81,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "المجوهرات والاكسسوارات",
     "link": "https://mtjr.at/KSaJh3CF75",
-    "discount": "5%",
-    "discountCap": 500
+    "discount": "5%"
   },
   {
     "name": "Black Dune OFF-ROAD",
@@ -103,8 +99,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/Asz7T54znq",
-    "discount": "20%",
-    "discountCap": 100
+    "discount": "20%"
   },
   {
     "name": "JUDY MARKETING",
@@ -138,8 +133,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/IrdGBCLWbK",
-    "discount": "5%",
-    "discountCap": 50
+    "discount": "5%"
   },
   {
     "name": "فوجير",
@@ -165,8 +159,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/zu6QwxAydQ",
-    "discount": "3%",
-    "discountCap": 90
+    "discount": "3%"
   },
   {
     "name": "SILVERA",
@@ -201,8 +194,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/DPKIsv_blb",
-    "discount": "5%",
-    "discountCap": 150
+    "discount": "5%"
   },
   {
     "name": "أثر العود",
@@ -227,8 +219,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "التعليم",
     "link": "https://mtjr.at/e6NHUeIE18",
-    "discount": "10%",
-    "discountCap": 80
+    "discount": "10%"
   },
   {
     "name": "لامي لتعليم اللغات",
@@ -261,8 +252,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العسل والتمور",
     "link": "https://mtjr.at/HWUZoEt5Ma",
-    "discount": "1%",
-    "discountCap": 1
+    "discount": "1%"
   },
   {
     "name": "🦋💪CoachDem",
@@ -271,8 +261,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "المنتجات الرقميه والاشتراكات",
     "link": "https://mtjr.at/BviN5lbDcw",
-    "discount": "5%",
-    "discountCap": 25
+    "discount": "5%"
   },
   {
     "name": "Elraya Store",
@@ -281,8 +270,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الألعاب",
     "link": "https://mtjr.at/Y3C0N7ZCtM",
-    "discount": "1%",
-    "discountCap": 100
+    "discount": "1%"
   },
   {
     "name": "الكنز",
@@ -291,8 +279,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "التعليم",
     "link": "https://mtjr.at/ZC2uu_jdwE",
-    "discount": "5%",
-    "discountCap": 10
+    "discount": "5%"
   },
   {
     "name": "Rawahl",
@@ -301,8 +288,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/FZM2rVRNhO",
-    "discount": "5%",
-    "discountCap": 5
+    "discount": "5%"
   },
   {
     "name": "N-ABAYA",
@@ -311,8 +297,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/mCBqfMCTKI",
-    "discount": "10%",
-    "discountCap": 10
+    "discount": "10%"
   },
   {
     "name": "NUTRISMARTER نيوتريسمارتر",
@@ -330,8 +315,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "المنتجات الرقميه والاشتراكات",
     "link": "https://mtjr.at/Vl6yaKgW8t",
-    "discount": "10%",
-    "discountCap": 7
+    "discount": "10%"
   },
   {
     "name": "بوتيك حورية HORIA BOUTIQUE",
@@ -349,8 +333,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "المنتجات الرقميه والاشتراكات",
     "link": "https://mtjr.at/q-n0k6mZ-1",
-    "discount": "5%",
-    "discountCap": 50
+    "discount": "5%"
   },
   {
     "name": "استشوار الفوليوم من ريبون - لون بينك - 1200 واط",
@@ -367,8 +350,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
     "link": "https://mtjr.at/ekwvQp7_Fc",
-    "discount": "2%",
-    "discountCap": 100
+    "discount": "2%"
   },
   {
     "name": "Chemira-fit®|Sportswear متجر الوحش",
@@ -377,8 +359,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/WafFXW04ea",
-    "discount": "10%",
-    "discountCap": 100
+    "discount": "10%"
   },
   {
     "name": "سهل للعطور",
@@ -396,8 +377,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
     "link": "https://mtjr.at/UH5yuPRIBt",
-    "discount": "15%",
-    "discountCap": 45
+    "discount": "15%"
   },
   {
     "name": "الموند هير للعناية بالشعر | Almond Hair",
@@ -406,8 +386,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
     "link": "https://mtjr.at/_9AtT76J7g",
-    "discount": "5%",
-    "discountCap": 200
+    "discount": "5%"
   },
   {
     "name": "أوبرا فاشن",
@@ -416,8 +395,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/ZaYIsYAlfx",
-    "discount": "10%",
-    "discountCap": 100
+    "discount": "10%"
   },
   {
     "name": "متجر بنتي معمول و كليجا | Maamoul",
@@ -435,8 +413,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
     "link": "https://mtjr.at/uR2KPb0HIM",
-    "discount": "5%",
-    "discountCap": 100
+    "discount": "5%"
   },
   {
     "name": "مركز راحة الظهر",
@@ -445,8 +422,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الكترونيات",
     "link": "https://mtjr.at/LiR5ks0AL7",
-    "discount": "5%",
-    "discountCap": 10
+    "discount": "5%"
   },
   {
     "name": "رسيفر أردني أو لبناني مع باقة بريموم + اشتراك سنة",
@@ -2066,8 +2042,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
     "link": "https://mtjr.at/CvzJeU8zGS",
-    "discount": "3%",
-    "discountCap": 250
+    "discount": "3%"
   },
   {
     "name": "Elfaleh",
@@ -2085,8 +2060,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الكترونيات",
     "link": "https://mtjr.at/6afff610d7nkml",
-    "discount": "5%",
-    "discountCap": 200
+    "discount": "5%"
   },
   {
     "name": "أوركيدا للمبيدات الزراعية",
@@ -2104,8 +2078,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "المنتجات الرقميه والاشتراكات",
     "link": "https://mtjr.at/iUUFdxAk1z",
-    "discount": "2%",
-    "discountCap": 10
+    "discount": "2%"
   },
   {
     "name": "التويجري للمستلزمات الرجالية",
@@ -2132,8 +2105,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأغذية",
     "link": "https://mtjr.at/6aff921f1yro4e",
-    "discount": "10%",
-    "discountCap": 10
+    "discount": "10%"
   },
   {
     "name": "سناف منتجات صحية بدون سكر",
@@ -2169,8 +2141,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "المنتجات الرقميه والاشتراكات",
     "link": "https://mtjr.at/-Wz6RV1TEF",
-    "discount": "2%",
-    "discountCap": 10
+    "discount": "2%"
   },
   {
     "name": "متجر الهدف",
@@ -2188,8 +2159,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأغذية",
     "link": "https://mtjr.at/6aff920bmiorb2",
-    "discount": "5%",
-    "discountCap": 25
+    "discount": "5%"
   },
   {
     "name": "بلانكو",
@@ -2246,8 +2216,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العسل والتمور",
     "link": "https://mtjr.at/-usGp4JVMt",
-    "discount": "7%",
-    "discountCap": 200
+    "discount": "7%"
   },
   {
     "name": "Nouvona",
@@ -2256,8 +2225,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/6afff623d1p9cw",
-    "discount": "5%",
-    "discountCap": 50
+    "discount": "5%"
   },
   {
     "name": "متجر بانافع للعود - السعودية",
@@ -2293,8 +2261,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/6afff630y7fi3e",
-    "discount": "5%",
-    "discountCap": 25
+    "discount": "5%"
   },
   {
     "name": "سلطان العسل",
@@ -2303,8 +2270,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العسل والتمور",
     "link": "https://mtjr.at/6afff63cfjtzfm",
-    "discount": "5%",
-    "discountCap": 150
+    "discount": "5%"
   },
   {
     "name": "الركن السويسري للساعات",
@@ -2322,8 +2288,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "المنتجات الرقميه والاشتراكات",
     "link": "https://mtjr.at/6aff91957kcojz",
-    "discount": "5%",
-    "discountCap": 25
+    "discount": "5%"
   },
   {
     "name": "فيكتوريون للعطور",
@@ -2350,8 +2315,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/nxDdjxdxrY",
-    "discount": "5%",
-    "discountCap": 500
+    "discount": "5%"
   },
   {
     "name": "سمارت هبSmart Hub1",
@@ -2449,8 +2413,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "السيارات",
     "link": "https://mtjr.at/6afff6552dueoq",
-    "discount": "5%",
-    "discountCap": 200
+    "discount": "5%"
   },
   {
     "name": "كيو كيو QQ",
@@ -2459,8 +2422,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/6afff65bspovk4",
-    "discount": "15%",
-    "discountCap": 30
+    "discount": "15%"
   },
   {
     "name": "جوسي فيب",
@@ -2469,8 +2431,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الكترونيات",
     "link": "https://mtjr.at/6afff662anclgg",
-    "discount": "10%",
-    "discountCap": 10
+    "discount": "10%"
   },
   {
     "name": "شركة صناع النهضة لقطع غيار السيارات",
@@ -2479,8 +2440,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "السيارات",
     "link": "https://mtjr.at/6afffb2ec1pgjb",
-    "discount": "5%",
-    "discountCap": 100
+    "discount": "5%"
   },
   {
     "name": "S49",
@@ -2489,8 +2449,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الطباعة والقرطاسية",
     "link": "https://mtjr.at/6afffb43g8n79q",
-    "discount": "5%",
-    "discountCap": 15
+    "discount": "5%"
   },
   {
     "name": "عالم الهزازي | ALAMALHAZAZY",
@@ -2508,8 +2467,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6afffb53m2nfqe",
-    "discount": "5%",
-    "discountCap": 100
+    "discount": "5%"
   },
   {
     "name": "الركن العماني للبان الفاخر",
@@ -2536,8 +2494,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "المجوهرات والاكسسوارات",
     "link": "https://mtjr.at/6afffb5fvcfefb",
-    "discount": "4%",
-    "discountCap": 500
+    "discount": "4%"
   },
   {
     "name": "مكتبة روكان",
@@ -2555,8 +2512,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/6afffb69kfwfyb",
-    "discount": "2%",
-    "discountCap": 30
+    "discount": "2%"
   },
   {
     "name": "الهدف للوازم الصيد والرحلات",
@@ -2565,8 +2521,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الديكور والاضاءه",
     "link": "https://mtjr.at/6afffb6fvik7a0",
-    "discount": "4%",
-    "discountCap": 350
+    "discount": "4%"
   },
   {
     "name": "حلا زاوية للعطارة",
@@ -2575,8 +2530,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأغذية",
     "link": "https://mtjr.at/6afffb72w74ahh",
-    "discount": "3%",
-    "discountCap": 200
+    "discount": "3%"
   },
   {
     "name": "شركة محمد القرشي للعطور",
@@ -2674,8 +2628,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
     "link": "https://mtjr.at/6afffbb6kmw4yn",
-    "discount": "5%",
-    "discountCap": 20
+    "discount": "5%"
   },
   {
     "name": "السلاطين",
@@ -2747,8 +2700,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الهدايا والورود",
     "link": "https://mtjr.at/6aff919d32b7xy",
-    "discount": "10%",
-    "discountCap": 30
+    "discount": "10%"
   },
   {
     "name": "ديـار العسل والتمور",
@@ -2793,8 +2745,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/N_rXdhMdJH",
-    "discount": "10%",
-    "discountCap": 200
+    "discount": "10%"
   },
   {
     "name": "جوهره أونلاين",
@@ -2803,8 +2754,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الألعاب",
     "link": "https://mtjr.at/Xx-gsqQ4wo",
-    "discount": "10%",
-    "discountCap": 20
+    "discount": "10%"
   },
   {
     "name": "شركة إيه إس براند",
@@ -2840,8 +2790,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
     "link": "https://mtjr.at/W-d1XwCKFl",
-    "discount": "9%",
-    "discountCap": 150
+    "discount": "9%"
   },
   {
     "name": "سيليا | الموقع الرسمي",
@@ -2877,8 +2826,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/s0q-Q0Jsmi",
-    "discount": "5%",
-    "discountCap": 500
+    "discount": "5%"
   },
   {
     "name": "المذاق الحجازي",
@@ -2923,8 +2871,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/yxeNcWZdof",
-    "discount": "6%",
-    "discountCap": 500
+    "discount": "6%"
   },
   {
     "name": "حنــاء رغـــد | Henna raghad",
@@ -2933,8 +2880,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
     "link": "https://mtjr.at/6aff91f5deboq2",
-    "discount": "3%",
-    "discountCap": 500
+    "discount": "3%"
   },
   {
     "name": "العواد للعود",
@@ -2952,8 +2898,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
     "link": "https://mtjr.at/IwqSUNelTY",
-    "discount": "3%",
-    "discountCap": 500
+    "discount": "3%"
   },
   {
     "name": "شروق ناي",
@@ -2962,8 +2907,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
     "link": "https://mtjr.at/U6kj7IaVcw",
-    "discount": "5%",
-    "discountCap": 10
+    "discount": "5%"
   },
   {
     "name": "سمارت تكنولوجي سوليشنز",
@@ -2981,8 +2925,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الألعاب",
     "link": "https://mtjr.at/6aff91faih52w1",
-    "discount": "2%",
-    "discountCap": 100
+    "discount": "2%"
   },
   {
     "name": "فاز كارد",
@@ -2991,8 +2934,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6aff91fa7q0v3z",
-    "discount": "1%",
-    "discountCap": 25
+    "discount": "1%"
   },
   {
     "name": "قطفة الجوف",
@@ -3010,8 +2952,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "المنتجات الرقميه والاشتراكات",
     "link": "https://mtjr.at/fIY4gNf0JE",
-    "discount": "5%",
-    "discountCap": 100
+    "discount": "5%"
   },
   {
     "name": "الشعر المثالي",
@@ -3029,8 +2970,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "القهوه والمحاصيل",
     "link": "https://mtjr.at/6aff9249k4xwq5",
-    "discount": "20%",
-    "discountCap": 50
+    "discount": "20%"
   },
   {
     "name": "متجر فارا",
@@ -3039,8 +2979,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/6aff92f7hzgh3p",
-    "discount": "10%",
-    "discountCap": 50
+    "discount": "10%"
   },
   {
     "name": "متجر رائد",
@@ -3049,8 +2988,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الألعاب",
     "link": "https://mtjr.at/6aff931c18ynht",
-    "discount": "15%",
-    "discountCap": 200
+    "discount": "15%"
   },
   {
     "name": "متجر جي كارد - GCard",
@@ -3068,8 +3006,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6aff939d3zom58",
-    "discount": "20%",
-    "discountCap": 50
+    "discount": "20%"
   },
   {
     "name": "عالطاير",
@@ -3078,8 +3015,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/6aff93e5w4kow5",
-    "discount": "20%",
-    "discountCap": 100
+    "discount": "20%"
   },
   {
     "name": "مؤسسة المستهلك الرقمي التجارية (كوبوناتي",
@@ -3088,8 +3024,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "المنتجات الرقميه والاشتراكات",
     "link": "https://mtjr.at/6b00385ci18utu",
-    "discount": "15%",
-    "discountCap": 100
+    "discount": "15%"
   },
   {
     "name": "newmax-newstep",
@@ -3098,8 +3033,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/6b003863stlnzh",
-    "discount": "10%",
-    "discountCap": 500
+    "discount": "10%"
   },
   {
     "name": "رسم للتصميم والخدمات التعليمية",
@@ -3162,8 +3096,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/6b00388fdaee4b",
-    "discount": "5%",
-    "discountCap": 50
+    "discount": "5%"
   },
   {
     "name": "مدى الرقمية - MADA STORE",
@@ -3181,8 +3114,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الصحة والعيادات",
     "link": "https://mtjr.at/6b003899z6irio",
-    "discount": "10%",
-    "discountCap": 300
+    "discount": "10%"
   },
   {
     "name": "هاتريك ستور",
@@ -3200,8 +3132,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الهدايا والورود",
     "link": "https://mtjr.at/6b0038a5um2rn5",
-    "discount": "5%",
-    "discountCap": 220
+    "discount": "5%"
   },
   {
     "name": "somebymi",
@@ -3219,8 +3150,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الرياضة واللياقة",
     "link": "https://mtjr.at/6b0038afpc9qhl",
-    "discount": "1%",
-    "discountCap": 1
+    "discount": "1%"
   },
   {
     "name": "متجر وصول",
@@ -3229,8 +3159,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الرياضة واللياقة",
     "link": "https://mtjr.at/6b0038b2klp1r4",
-    "discount": "10%",
-    "discountCap": 150
+    "discount": "10%"
   },
   {
     "name": "Vaultlauncher",
@@ -3284,8 +3213,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/6b0038dbmkw50k",
-    "discount": "5%",
-    "discountCap": 100
+    "discount": "5%"
   },
   {
     "name": "Hind Design - هند ديزاين",
@@ -3303,8 +3231,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/6b0038ebe16orc",
-    "discount": "5%",
-    "discountCap": 7
+    "discount": "5%"
   },
   {
     "name": "Batci",
@@ -3313,8 +3240,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
     "link": "https://mtjr.at/6b0038eexlcx0z",
-    "discount": "15%",
-    "discountCap": 40
+    "discount": "15%"
   },
   {
     "name": "قصص العود",
@@ -3323,8 +3249,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/6b0038fb3bbwgu",
-    "discount": "5%",
-    "discountCap": 70
+    "discount": "5%"
   },
   {
     "name": "الفنت",
@@ -3342,8 +3267,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الهدايا والورود",
     "link": "https://mtjr.at/6b0039078up1ep",
-    "discount": "10%",
-    "discountCap": 200
+    "discount": "10%"
   },
   {
     "name": "متجر مفتاح MFTAAH Store",
@@ -3406,8 +3330,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b0068f8jxlazg",
-    "discount": "5%",
-    "discountCap": 12
+    "discount": "5%"
   },
   {
     "name": "وصية - ورّث مصحفا",
@@ -3416,8 +3339,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "المنتجات الرقميه والاشتراكات",
     "link": "https://mtjr.at/6b0068ff6tr09q",
-    "discount": "5%",
-    "discountCap": 500
+    "discount": "5%"
   },
   {
     "name": "عبايات روزيلا",
@@ -3444,8 +3366,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الهدايا والورود",
     "link": "https://mtjr.at/6b00690e1c2o2w",
-    "discount": "5%",
-    "discountCap": 20
+    "discount": "5%"
   },
   {
     "name": "عطار اميرتي",
@@ -3499,8 +3420,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/6b00692bbqpkzr",
-    "discount": "8%",
-    "discountCap": 100
+    "discount": "8%"
   },
   {
     "name": "رافه",
@@ -3545,8 +3465,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "المجوهرات والاكسسوارات",
     "link": "https://mtjr.at/6b006944cyww43",
-    "discount": "5%",
-    "discountCap": 200
+    "discount": "5%"
   },
   {
     "name": "COZYBABY",
@@ -3564,8 +3483,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الديكور والاضاءه",
     "link": "https://mtjr.at/6b00694ez2t7za",
-    "discount": "10%",
-    "discountCap": 100
+    "discount": "10%"
   },
   {
     "name": "زمرد",
@@ -3628,8 +3546,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الألعاب",
     "link": "https://mtjr.at/6b006970lza99i",
-    "discount": "5%",
-    "discountCap": 100
+    "discount": "5%"
   },
   {
     "name": "mrs.grasses",
@@ -3638,8 +3555,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/6b006976xy0okh",
-    "discount": "5%",
-    "discountCap": 15
+    "discount": "5%"
   },
   {
     "name": "Marvina",
@@ -3657,8 +3573,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الرياضة واللياقة",
     "link": "https://mtjr.at/6b006980zjxwu5",
-    "discount": "60%",
-    "discountCap": 50
+    "discount": "60%"
   },
   {
     "name": "عطورات روناس",
@@ -3676,8 +3591,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الديكور والاضاءه",
     "link": "https://mtjr.at/6b00698apez26a",
-    "discount": "5%",
-    "discountCap": 50
+    "discount": "5%"
   },
   {
     "name": "Print One",
@@ -3686,8 +3600,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الطباعة والقرطاسية",
     "link": "https://mtjr.at/6b006990t5ubs4",
-    "discount": "5%",
-    "discountCap": 30
+    "discount": "5%"
   },
   {
     "name": "oneshot",
@@ -3696,8 +3609,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الهدايا والورود",
     "link": "https://mtjr.at/6b006993q9i5d1",
-    "discount": "10%",
-    "discountCap": 50
+    "discount": "10%"
   },
   {
     "name": "زاخر للسبح الفاخرة",
@@ -3715,8 +3627,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الهدايا والورود",
     "link": "https://mtjr.at/6b00699dnsgjvl",
-    "discount": "10%",
-    "discountCap": 500
+    "discount": "10%"
   },
   {
     "name": "سمارت ايكو Smart Eco",
@@ -3725,8 +3636,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/6b0069a3og5gvh",
-    "discount": "5%",
-    "discountCap": 15
+    "discount": "5%"
   },
   {
     "name": "خولة آرت",
@@ -3735,8 +3645,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b0069a6hl7v5m",
-    "discount": "10%",
-    "discountCap": 200
+    "discount": "10%"
   },
   {
     "name": "متجر بيان كلاود",
@@ -3745,8 +3654,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/6b0069adqbp2r5",
-    "discount": "2%",
-    "discountCap": 100
+    "discount": "2%"
   },
   {
     "name": "متجر نجد",
@@ -3755,8 +3663,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الهدايا والورود",
     "link": "https://mtjr.at/6b0069b0ykelc1",
-    "discount": "5%",
-    "discountCap": 5
+    "discount": "5%"
   },
   {
     "name": "متجر سترين للأحجار الكريمة",
@@ -3774,8 +3681,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الكترونيات",
     "link": "https://mtjr.at/6b0069b9frs9fm",
-    "discount": "10%",
-    "discountCap": 800
+    "discount": "10%"
   },
   {
     "name": "متجر لونسي",
@@ -3784,8 +3690,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "المجوهرات والاكسسوارات",
     "link": "https://mtjr.at/6b0069c062w0gq",
-    "discount": "10%",
-    "discountCap": 50
+    "discount": "10%"
   },
   {
     "name": "كرايدو",
@@ -3794,8 +3699,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "السيارات",
     "link": "https://mtjr.at/6b0069c322323q",
-    "discount": "5%",
-    "discountCap": 30
+    "discount": "5%"
   },
   {
     "name": "ASWAR",
@@ -3804,8 +3708,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العسل والتمور",
     "link": "https://mtjr.at/6b006a0emv4mh2",
-    "discount": "10%",
-    "discountCap": 40
+    "discount": "10%"
   },
   {
     "name": "NZM حلول متكاملة لمنزل جاهز وأثاث مميز",
@@ -3814,8 +3717,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الديكور والاضاءه",
     "link": "https://mtjr.at/6b006a1540zxfg",
-    "discount": "5%",
-    "discountCap": 400
+    "discount": "5%"
   },
   {
     "name": "كاميليا للعطور",
@@ -3851,8 +3753,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الكترونيات",
     "link": "https://mtjr.at/6b0176c079u6ox",
-    "discount": "5%",
-    "discountCap": 25
+    "discount": "5%"
   },
   {
     "name": "كمّلها",
@@ -3861,8 +3762,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الطباعة والقرطاسية",
     "link": "https://mtjr.at/6b0176c33nzvd1",
-    "discount": "10%",
-    "discountCap": 50
+    "discount": "10%"
   },
   {
     "name": "متجر إيلان",
@@ -3871,8 +3771,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
     "link": "https://mtjr.at/6b0176c97m0hxw",
-    "discount": "10%",
-    "discountCap": 10
+    "discount": "10%"
   },
   {
     "name": "VevaSilver - فيفا سيلفر",
@@ -3899,8 +3798,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
     "link": "https://mtjr.at/6b0176dcc3s0kh",
-    "discount": "10%",
-    "discountCap": 300
+    "discount": "10%"
   },
   {
     "name": "متجر عشبة",
@@ -3909,8 +3807,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العسل والتمور",
     "link": "https://mtjr.at/6b0176dftmfdow",
-    "discount": "6%",
-    "discountCap": 40
+    "discount": "6%"
   },
   {
     "name": "عيون عبير للبصريات",
@@ -3919,8 +3816,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b01770anuvm5h",
-    "discount": "10%",
-    "discountCap": 50
+    "discount": "10%"
   },
   {
     "name": "متجر كاليدو",
@@ -3929,8 +3825,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الرياضة واللياقة",
     "link": "https://mtjr.at/6b01a014jiccy2",
-    "discount": "10%",
-    "discountCap": 50
+    "discount": "10%"
   },
   {
     "name": "محمصة أرض الصنوبر",
@@ -3939,8 +3834,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "القهوه والمحاصيل",
     "link": "https://mtjr.at/6b01a018jz4em8",
-    "discount": "10%",
-    "discountCap": 100
+    "discount": "10%"
   },
   {
     "name": "عرش",
@@ -3958,8 +3852,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
     "link": "https://mtjr.at/6b01a024hctuqo",
-    "discount": "10%",
-    "discountCap": 500
+    "discount": "10%"
   },
   {
     "name": "متجر فنون",
@@ -3968,8 +3861,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/6b01a028vsb0sn",
-    "discount": "20%",
-    "discountCap": 500
+    "discount": "20%"
   },
   {
     "name": "سورمي /SORME السعودية",
@@ -3996,8 +3888,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأغذية",
     "link": "https://mtjr.at/6b01a0381czn2s",
-    "discount": "7%",
-    "discountCap": 250
+    "discount": "7%"
   },
   {
     "name": "2RENZ/تورنز",
@@ -4015,8 +3906,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الألعاب",
     "link": "https://mtjr.at/6b01d873un4kl8",
-    "discount": "10%",
-    "discountCap": 12
+    "discount": "10%"
   },
   {
     "name": "لوك بوتيك",
@@ -4043,8 +3933,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الرياضة واللياقة",
     "link": "https://mtjr.at/6b01d883z44gj2",
-    "discount": "3%",
-    "discountCap": 180
+    "discount": "3%"
   },
   {
     "name": "اوتاث",
@@ -4062,8 +3951,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b01d88dfdiw0r",
-    "discount": "2%",
-    "discountCap": 5
+    "discount": "2%"
   },
   {
     "name": "جلومي",
@@ -4072,8 +3960,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الصحة والعيادات",
     "link": "https://mtjr.at/6b01d893vo7gcm",
-    "discount": "10%",
-    "discountCap": 50
+    "discount": "10%"
   },
   {
     "name": "الحجاب الأنيق",
@@ -4118,8 +4005,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الديكور والاضاءه",
     "link": "https://mtjr.at/6b01f4c2u41fp3",
-    "discount": "10%",
-    "discountCap": 100
+    "discount": "10%"
   },
   {
     "name": "مجوهرات لاكجري",
@@ -4146,8 +4032,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b01f4d2m2tou0",
-    "discount": "5%",
-    "discountCap": 300
+    "discount": "5%"
   },
   {
     "name": "ورقة خام  PAPER RAW",
@@ -4156,8 +4041,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الطباعة والقرطاسية",
     "link": "https://mtjr.at/6b01f4d8fw1ecj",
-    "discount": "10%",
-    "discountCap": 50
+    "discount": "10%"
   },
   {
     "name": "متجر مصحف",
@@ -4166,8 +4050,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الديكور والاضاءه",
     "link": "https://mtjr.at/6b01f4dcc5lrve",
-    "discount": "5%",
-    "discountCap": 10
+    "discount": "5%"
   },
   {
     "name": "رهاف للمجوهرات الفضية",
@@ -4185,8 +4068,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الكترونيات",
     "link": "https://mtjr.at/6b01f509ry73ar",
-    "discount": "2%",
-    "discountCap": 50
+    "discount": "2%"
   },
   {
     "name": "ميتا ديجيتال",
@@ -4195,8 +4077,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "المنتجات الرقميه والاشتراكات",
     "link": "https://mtjr.at/6b01f510a9p3tx",
-    "discount": "5%",
-    "discountCap": 50
+    "discount": "5%"
   },
   {
     "name": "منصة نعين للخدمات الالكترونية",
@@ -4214,8 +4095,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الكترونيات",
     "link": "https://mtjr.at/6b02c7bfvvyfe3",
-    "discount": "4%",
-    "discountCap": 200
+    "discount": "4%"
   },
   {
     "name": "متجر نوادر ديور",
@@ -4224,8 +4104,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/6b02c7cc1frzxq",
-    "discount": "5%",
-    "discountCap": 500
+    "discount": "5%"
   },
   {
     "name": "تكنو تولز",
@@ -4243,8 +4122,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "المنتجات الرقميه والاشتراكات",
     "link": "https://mtjr.at/6b02c7d6pl8ui3",
-    "discount": "5%",
-    "discountCap": 100
+    "discount": "5%"
   },
   {
     "name": "الحلقة أونلاين",
@@ -4253,8 +4131,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العسل والتمور",
     "link": "https://mtjr.at/6b02c7d9xtn0cz",
-    "discount": "7%",
-    "discountCap": 100
+    "discount": "7%"
   },
   {
     "name": "عبايات خمائل",
@@ -4281,8 +4158,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الألعاب",
     "link": "https://mtjr.at/6b02c7e9b8zwml",
-    "discount": "5%",
-    "discountCap": 100
+    "discount": "5%"
   },
   {
     "name": "ديكورا",
@@ -4291,8 +4167,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الديكور والاضاءه",
     "link": "https://mtjr.at/6b02c7edq3z277",
-    "discount": "5%",
-    "discountCap": 500
+    "discount": "5%"
   },
   {
     "name": "منصة كياسة",
@@ -4328,8 +4203,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "القهوه والمحاصيل",
     "link": "https://mtjr.at/6b02e40am556jv",
-    "discount": "5%",
-    "discountCap": 500
+    "discount": "5%"
   },
   {
     "name": "ريڤان",
@@ -4347,8 +4221,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الألعاب",
     "link": "https://mtjr.at/6b02e4140xdews",
-    "discount": "5%",
-    "discountCap": 20
+    "discount": "5%"
   },
   {
     "name": "فايوليت | Viollet",
@@ -4366,8 +4239,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/6b02e41eifumbi",
-    "discount": "2%",
-    "discountCap": 15
+    "discount": "2%"
   },
   {
     "name": "باينتك بالعربي",
@@ -4394,8 +4266,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الألعاب",
     "link": "https://mtjr.at/6b02f1a2dvhc7r",
-    "discount": "8%",
-    "discountCap": 70
+    "discount": "8%"
   },
   {
     "name": "عالم رحال",
@@ -4404,8 +4275,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العسل والتمور",
     "link": "https://mtjr.at/6b02f1catxug2h",
-    "discount": "2%",
-    "discountCap": 50
+    "discount": "2%"
   },
   {
     "name": "SKOL",
@@ -4414,8 +4284,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "القهوه والمحاصيل",
     "link": "https://mtjr.at/6b02f1ce2y6dhs",
-    "discount": "10%",
-    "discountCap": 200
+    "discount": "10%"
   },
   {
     "name": "حلويات ليال المرح",
@@ -4424,8 +4293,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأغذية",
     "link": "https://mtjr.at/6b02f1d4rcwx8f",
-    "discount": "5%",
-    "discountCap": 100
+    "discount": "5%"
   },
   {
     "name": "متخصص القطع",
@@ -4434,8 +4302,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b02f1d818hhs9",
-    "discount": "5%",
-    "discountCap": 200
+    "discount": "5%"
   },
   {
     "name": "بزل للالعاب التعليمية",
@@ -4444,8 +4311,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الألعاب",
     "link": "https://mtjr.at/6b02f1de97gfvi",
-    "discount": "5%",
-    "discountCap": 500
+    "discount": "5%"
   },
   {
     "name": "قطاف الطبيعة",
@@ -4454,8 +4320,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الصحة والعيادات",
     "link": "https://mtjr.at/6b02f1e2r4cg9w",
-    "discount": "5%",
-    "discountCap": 10
+    "discount": "5%"
   },
   {
     "name": "HOUSE STORE",
@@ -4464,8 +4329,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "المنتجات الرقميه والاشتراكات",
     "link": "https://mtjr.at/6b02f1e8y8eztv",
-    "discount": "3%",
-    "discountCap": 100
+    "discount": "3%"
   },
   {
     "name": "شركة لارا السعودية",
@@ -4474,8 +4338,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/6b02f1ebo0f7pg",
-    "discount": "5%",
-    "discountCap": 250
+    "discount": "5%"
   },
   {
     "name": "شركة أفق الهندسة للتجارة والمقاولات",
@@ -4536,8 +4399,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "القهوه والمحاصيل",
     "link": "https://mtjr.at/s8ddBc9cKI",
-    "discount": "3%",
-    "discountCap": 20
+    "discount": "3%"
   },
   {
     "name": "سَ | وَظائف",
@@ -4546,8 +4408,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "التعليم",
     "link": "https://mtjr.at/_DvEIJ3P0v",
-    "discount": "5%",
-    "discountCap": 5
+    "discount": "5%"
   },
   {
     "name": "ماهرون للإنارة - صنعت لتدوم",
@@ -4556,8 +4417,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/7nhQge7kcd",
-    "discount": "5%",
-    "discountCap": 20
+    "discount": "5%"
   },
   {
     "name": "كِلْمِنْتَان لِلْعُود والكَهرمان 🤎",
@@ -4566,8 +4426,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/sHNgM6gpbC",
-    "discount": "5%",
-    "discountCap": 10
+    "discount": "5%"
   },
   {
     "name": "رويال ديزاين",
@@ -4585,8 +4444,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "المنتجات الرقميه والاشتراكات",
     "link": "https://mtjr.at/m2080p7LM4",
-    "discount": "10%",
-    "discountCap": 350
+    "discount": "10%"
   },
   {
     "name": "جي بي اورجانيك",
@@ -4595,8 +4453,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
     "link": "https://mtjr.at/vHkDgM_8g0",
-    "discount": "4%",
-    "discountCap": 50
+    "discount": "4%"
   },
   {
     "name": "سديم العود",
@@ -4605,8 +4462,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/dcqa6Y4WIr",
-    "discount": "20%",
-    "discountCap": 200
+    "discount": "20%"
   },
   {
     "name": "منصة ميزانية",
@@ -4615,8 +4471,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "السيارات",
     "link": "https://mtjr.at/A-hqaifn0a",
-    "discount": "5%",
-    "discountCap": 45
+    "discount": "5%"
   },
   {
     "name": "عبايات إيسال | ISAL ABAYAS",
@@ -4625,8 +4480,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/kkfPtutzQW",
-    "discount": "10%",
-    "discountCap": 50
+    "discount": "10%"
   },
   {
     "name": "GREY",
@@ -4635,8 +4489,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الديكور والاضاءه",
     "link": "https://mtjr.at/VC_5W3NVsZ",
-    "discount": "3%",
-    "discountCap": 10
+    "discount": "3%"
   },
   {
     "name": "لومير | LUMIÈRE",
@@ -4645,8 +4498,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الصحة والعيادات",
     "link": "https://mtjr.at/msg8W21ZTK",
-    "discount": "5%",
-    "discountCap": 20
+    "discount": "5%"
   },
   {
     "name": "سَنّد",
@@ -4655,8 +4507,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "المجوهرات والاكسسوارات",
     "link": "https://mtjr.at/KiWplN40WE",
-    "discount": "10%",
-    "discountCap": 100
+    "discount": "10%"
   },
   {
     "name": "ليال للفساتين",
@@ -4665,8 +4516,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/6b0419633d5q2e",
-    "discount": "10%",
-    "discountCap": 250
+    "discount": "10%"
   },
   {
     "name": "ايلي",
@@ -4684,8 +4534,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الكترونيات",
     "link": "https://mtjr.at/6b0435eezh5n2w",
-    "discount": "5%",
-    "discountCap": 100
+    "discount": "5%"
   },
   {
     "name": "بيت المانوكا",
@@ -4721,8 +4570,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الديكور والاضاءه",
     "link": "https://mtjr.at/6b0436044w1dro",
-    "discount": "10%",
-    "discountCap": 500
+    "discount": "10%"
   },
   {
     "name": "Sleep Home",
@@ -4758,8 +4606,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الديكور والاضاءه",
     "link": "https://mtjr.at/6b043617b6vhwm",
-    "discount": "10%",
-    "discountCap": 15
+    "discount": "10%"
   },
   {
     "name": "اي ام جي EMG للطاقة الشمسية",
@@ -4768,8 +4615,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الكترونيات",
     "link": "https://mtjr.at/6b04361aj48n8f",
-    "discount": "5%",
-    "discountCap": 100
+    "discount": "5%"
   },
   {
     "name": "الركن الرسمي للعطور",
@@ -4796,8 +4642,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العسل والتمور",
     "link": "https://mtjr.at/6b04431eizir4a",
-    "discount": "10%",
-    "discountCap": 200
+    "discount": "10%"
   },
   {
     "name": "3MAX",
@@ -4806,8 +4651,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الديكور والاضاءه",
     "link": "https://mtjr.at/6b044324kjg431",
-    "discount": "5%",
-    "discountCap": 200
+    "discount": "5%"
   },
   {
     "name": "Banana.sa",
@@ -4825,8 +4669,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأغذية",
     "link": "https://mtjr.at/6b04432eb4kmkw",
-    "discount": "5%",
-    "discountCap": 500
+    "discount": "5%"
   },
   {
     "name": "متجر كينو",
@@ -4835,8 +4678,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b044334h6rbq0",
-    "discount": "5%",
-    "discountCap": 9
+    "discount": "5%"
   },
   {
     "name": "Natural Care",
@@ -4845,8 +4687,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
     "link": "https://mtjr.at/6b044337le9v50",
-    "discount": "10%",
-    "discountCap": 100
+    "discount": "10%"
   },
   {
     "name": "متجر الزورو | ELZORO",
@@ -4855,8 +4696,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b04433ef7aye8",
-    "discount": "1%",
-    "discountCap": 10
+    "discount": "1%"
   },
   {
     "name": "RONAK",
@@ -4865,8 +4705,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b044341dxz9zn",
-    "discount": "2%",
-    "discountCap": 50
+    "discount": "2%"
   },
   {
     "name": "حلول ايسر",
@@ -4893,8 +4732,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/6b045cc699cl6c",
-    "discount": "10%",
-    "discountCap": 50
+    "discount": "10%"
   },
   {
     "name": "نقاوة+",
@@ -4903,8 +4741,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b045ccdhue1oy",
-    "discount": "10%",
-    "discountCap": 10
+    "discount": "10%"
   },
   {
     "name": "آوت لت جمالِك للعناية",
@@ -4913,8 +4750,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
     "link": "https://mtjr.at/6b045cd3cnsqvf",
-    "discount": "5%",
-    "discountCap": 50
+    "discount": "5%"
   },
   {
     "name": "ازين الطيب للعود",
@@ -4923,8 +4759,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/6b045cd9ybjgwc",
-    "discount": "5%",
-    "discountCap": 100
+    "discount": "5%"
   },
   {
     "name": "رفليكشن",
@@ -4942,8 +4777,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الألعاب",
     "link": "https://mtjr.at/6b045d0afc04gh",
-    "discount": "5%",
-    "discountCap": 500
+    "discount": "5%"
   },
   {
     "name": "ريد زون ستور",
@@ -4952,8 +4786,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الهدايا والورود",
     "link": "https://mtjr.at/6b045d10p3t31n",
-    "discount": "5%",
-    "discountCap": 10
+    "discount": "5%"
   },
   {
     "name": "بن لبخان للعود",
@@ -4971,8 +4804,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b047beb75lkdw",
-    "discount": "5%",
-    "discountCap": 200
+    "discount": "5%"
   },
   {
     "name": "صناع القهوة | صناع السعادة",
@@ -4981,8 +4813,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "القهوه والمحاصيل",
     "link": "https://mtjr.at/6b047bf12q8qyx",
-    "discount": "5%",
-    "discountCap": 100
+    "discount": "5%"
   },
   {
     "name": "بيت القفطان",
@@ -4991,8 +4822,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/6b047c2dekcf4i",
-    "discount": "1%",
-    "discountCap": 10
+    "discount": "1%"
   },
   {
     "name": "كيتو هاوس - عالمك الصحي",
@@ -5010,8 +4840,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العسل والتمور",
     "link": "https://mtjr.at/6b047c6c8nn1dj",
-    "discount": "5%",
-    "discountCap": 50
+    "discount": "5%"
   },
   {
     "name": "أرت الأضواء التجارية",
@@ -5029,8 +4858,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b047cb90wjr1q",
-    "discount": "7%",
-    "discountCap": 100
+    "discount": "7%"
   },
   {
     "name": "اسيف",
@@ -5039,8 +4867,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "المجوهرات والاكسسوارات",
     "link": "https://mtjr.at/6b047cbf0h8pft",
-    "discount": "5%",
-    "discountCap": 20
+    "discount": "5%"
   },
   {
     "name": "مفارش تيري",
@@ -5058,8 +4885,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الصحة والعيادات",
     "link": "https://mtjr.at/6b047ced1gqavl",
-    "discount": "10%",
-    "discountCap": 100
+    "discount": "10%"
   },
   {
     "name": "لولين Looleen",
@@ -5086,8 +4912,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "السيارات",
     "link": "https://mtjr.at/6b056acerk9vn4",
-    "discount": "5%",
-    "discountCap": 3
+    "discount": "5%"
   },
   {
     "name": "متجر رف",
@@ -5114,8 +4939,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الرياضة واللياقة",
     "link": "https://mtjr.at/6b056ad287ddjm",
-    "discount": "5%",
-    "discountCap": 50
+    "discount": "5%"
   },
   {
     "name": "سموك سايت _ Smok Site",
@@ -5124,8 +4948,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الكترونيات",
     "link": "https://mtjr.at/6b056ad5itluow",
-    "discount": "5%",
-    "discountCap": 20
+    "discount": "5%"
   },
   {
     "name": "AuruMed",
@@ -5143,8 +4966,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الهدايا والورود",
     "link": "https://mtjr.at/6b056ae2i526l6",
-    "discount": "5%",
-    "discountCap": 100
+    "discount": "5%"
   },
   {
     "name": "متجر هوج",
@@ -5153,8 +4975,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "القهوه والمحاصيل",
     "link": "https://mtjr.at/6b056ae5bjcm3l",
-    "discount": "5%",
-    "discountCap": 150
+    "discount": "5%"
   },
   {
     "name": "سليب واي",
@@ -5163,8 +4984,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b0587e1o99kre",
-    "discount": "5%",
-    "discountCap": 200
+    "discount": "5%"
   },
   {
     "name": "متجر زاج ستور",
@@ -5191,8 +5011,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الهدايا والورود",
     "link": "https://mtjr.at/6b058853sb4ckd",
-    "discount": "5%",
-    "discountCap": 20
+    "discount": "5%"
   },
   {
     "name": "المخلط الذهبي للعود",
@@ -5201,8 +5020,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/6b05887bq3pkla",
-    "discount": "3%",
-    "discountCap": 150
+    "discount": "3%"
   },
   {
     "name": "فيب ريلاكس - افضل متجر فيب أصلي في جدة",
@@ -5211,8 +5029,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الكترونيات",
     "link": "https://mtjr.at/6b0588a55a8rxg",
-    "discount": "5%",
-    "discountCap": 20
+    "discount": "5%"
   },
   {
     "name": "لمبة للإنارة",
@@ -5221,8 +5038,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الديكور والاضاءه",
     "link": "https://mtjr.at/6b0588ccinhu2q",
-    "discount": "5%",
-    "discountCap": 500
+    "discount": "5%"
   },
   {
     "name": "BuFF",
@@ -5231,8 +5047,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الرياضة واللياقة",
     "link": "https://mtjr.at/6b0588cfu4yvoz",
-    "discount": "5%",
-    "discountCap": 150
+    "discount": "5%"
   },
   {
     "name": "شركة عرش العطور المتخصصة",
@@ -5250,8 +5065,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الألعاب",
     "link": "https://mtjr.at/6b0588d99dn2e9",
-    "discount": "5%",
-    "discountCap": 200
+    "discount": "5%"
   },
   {
     "name": "الشراء الذكي",
@@ -5260,8 +5074,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الهدايا والورود",
     "link": "https://mtjr.at/6b0594bdmatede",
-    "discount": "5%",
-    "discountCap": 10
+    "discount": "5%"
   },
   {
     "name": "MATCHA SUPPLY",
@@ -5270,8 +5083,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b0594c0mrhpt6",
-    "discount": "5%",
-    "discountCap": 200
+    "discount": "5%"
   },
   {
     "name": "ملك ستور | MLK STORE",
@@ -5280,8 +5092,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "القهوه والمحاصيل",
     "link": "https://mtjr.at/6b0594c7c8mnzu",
-    "discount": "1%",
-    "discountCap": 11
+    "discount": "1%"
   },
   {
     "name": "طفل احلامي",
@@ -5290,8 +5101,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/6b0594ca7gmszq",
-    "discount": "5%",
-    "discountCap": 250
+    "discount": "5%"
   },
   {
     "name": "بوخمسين للمفارش",
@@ -5309,8 +5119,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الكترونيات",
     "link": "https://mtjr.at/6b0594d3ltlm8i",
-    "discount": "10%",
-    "discountCap": 39
+    "discount": "10%"
   },
   {
     "name": "SELECT PHARMACY",
@@ -5319,8 +5128,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الصحة والعيادات",
     "link": "https://mtjr.at/6b0594dad6jr7a",
-    "discount": "5%",
-    "discountCap": 50
+    "discount": "5%"
   },
   {
     "name": "Larva",
@@ -5338,8 +5146,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الصحة والعيادات",
     "link": "https://mtjr.at/6b059547froqxb",
-    "discount": "5%",
-    "discountCap": 15
+    "discount": "5%"
   },
   {
     "name": "متجر فيب كنة مزاج",
@@ -5348,8 +5155,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الكترونيات",
     "link": "https://mtjr.at/6b05954d94rb6q",
-    "discount": "5%",
-    "discountCap": 100
+    "discount": "5%"
   },
   {
     "name": "دراق / Drag",
@@ -5358,8 +5164,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الديكور والاضاءه",
     "link": "https://mtjr.at/6b05cd29zxd57h",
-    "discount": "10%",
-    "discountCap": 200
+    "discount": "10%"
   },
   {
     "name": "هاتفي ثري",
@@ -5377,8 +5182,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
     "link": "https://mtjr.at/6b05cd32agwvpr",
-    "discount": "5%",
-    "discountCap": 20
+    "discount": "5%"
   },
   {
     "name": "متجر ريفو",
@@ -5423,8 +5227,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الديكور والاضاءه",
     "link": "https://mtjr.at/6b05cd6d0z12ej",
-    "discount": "25%",
-    "discountCap": 25
+    "discount": "25%"
   },
   {
     "name": "متجر واي زد  | YZ Store",
@@ -5433,8 +5236,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b05cd72m9pn2j",
-    "discount": "5%",
-    "discountCap": 9
+    "discount": "5%"
   },
   {
     "name": "العمري بلازا",
@@ -5443,8 +5245,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b05cd79644ln5",
-    "discount": "7%",
-    "discountCap": 160
+    "discount": "7%"
   },
   {
     "name": "المنزل المتكامل",
@@ -5462,8 +5263,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b05e916iapagg",
-    "discount": "2%",
-    "discountCap": 500
+    "discount": "2%"
   },
   {
     "name": "سموك فيب",
@@ -5472,8 +5272,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الكترونيات",
     "link": "https://mtjr.at/6b05e91bsgko0f",
-    "discount": "5%",
-    "discountCap": 99
+    "discount": "5%"
   },
   {
     "name": "المنار ستور",
@@ -5509,8 +5308,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b05e956gnt4yc",
-    "discount": "5%",
-    "discountCap": 100
+    "discount": "5%"
   },
   {
     "name": "أصغر علي السعودية",
@@ -5519,8 +5317,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b05e981r6ft94",
-    "discount": "10%",
-    "discountCap": 10
+    "discount": "10%"
   },
   {
     "name": "كورال للاقمشة الرجالية",
@@ -5529,8 +5326,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b05e984vzbhs3",
-    "discount": "5%",
-    "discountCap": 30
+    "discount": "5%"
   },
   {
     "name": "عتيق الانفاس",
@@ -5548,8 +5344,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأغذية",
     "link": "https://mtjr.at/6b06bc0932mce7",
-    "discount": "2%",
-    "discountCap": 100
+    "discount": "2%"
   },
   {
     "name": "الوكيل للألعاب",
@@ -5567,8 +5362,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b06bc137p5myl",
-    "discount": "5%",
-    "discountCap": 50
+    "discount": "5%"
   },
   {
     "name": "تدلل العناية | tdalalcare",
@@ -5577,8 +5371,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
     "link": "https://mtjr.at/6b06bc197clu3t",
-    "discount": "10%",
-    "discountCap": 100
+    "discount": "10%"
   },
   {
     "name": "وكلاء الفيب - معتمد في السعودية",
@@ -5587,8 +5380,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الكترونيات",
     "link": "https://mtjr.at/6b06bc1cg8lgrb",
-    "discount": "5%",
-    "discountCap": 20
+    "discount": "5%"
   },
   {
     "name": "MIRAS",
@@ -5597,8 +5389,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/6b06bc22cx8p7n",
-    "discount": "20%",
-    "discountCap": 20
+    "discount": "20%"
   },
   {
     "name": "متجر مسواكنا",
@@ -5616,8 +5407,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الكترونيات",
     "link": "https://mtjr.at/6b06bc2c8tw8ve",
-    "discount": "15%",
-    "discountCap": 50
+    "discount": "15%"
   },
   {
     "name": "مجوهرات فارس FARIS Jewelry",
@@ -5671,8 +5461,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأغذية",
     "link": "https://mtjr.at/6b06d867uxn9l7",
-    "discount": "5%",
-    "discountCap": 30
+    "discount": "5%"
   },
   {
     "name": "رواد البوادي للرحلات",
@@ -5708,8 +5497,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
     "link": "https://mtjr.at/6b06d89c76b0a9",
-    "discount": "5%",
-    "discountCap": 100
+    "discount": "5%"
   },
   {
     "name": "حلالنا",
@@ -5727,8 +5515,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b06e623r9m75m",
-    "discount": "2%",
-    "discountCap": 100
+    "discount": "2%"
   },
   {
     "name": "المغربي للعود",
@@ -5737,8 +5524,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/6b06e629s3et0u",
-    "discount": "5%",
-    "discountCap": 50
+    "discount": "5%"
   },
   {
     "name": "متجر سمفونية عطر",
@@ -5783,8 +5569,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الصحة والعيادات",
     "link": "https://mtjr.at/6b06e642jlevvc",
-    "discount": "10%",
-    "discountCap": 100
+    "discount": "10%"
   },
   {
     "name": "متجر  KAN",
@@ -5793,8 +5578,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الديكور والاضاءه",
     "link": "https://mtjr.at/6b06e649kradsx",
-    "discount": "1%",
-    "discountCap": 20
+    "discount": "1%"
   },
   {
     "name": "ذبيحتك لباب بيتك",
@@ -5803,8 +5587,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/6b06e64cnoj6f6",
-    "discount": "1%",
-    "discountCap": 2
+    "discount": "1%"
   },
   {
     "name": "ملازم الاجتهاد",
@@ -5822,8 +5605,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/6b071e62ry3v9i",
-    "discount": "60%",
-    "discountCap": 100
+    "discount": "60%"
   },
   {
     "name": "أَثَر القران | ورّث مصحفاً عن من تحب",
@@ -5832,8 +5614,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b071e8bwj7jwr",
-    "discount": "1%",
-    "discountCap": 1
+    "discount": "1%"
   },
   {
     "name": "متجر التقنية للاتصالات",
@@ -5842,8 +5623,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b071e90dw3qta",
-    "discount": "1%",
-    "discountCap": 15
+    "discount": "1%"
   },
   {
     "name": "بوابة اكس",
@@ -5852,8 +5632,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الكترونيات",
     "link": "https://mtjr.at/6b071e962bu85v",
-    "discount": "2%",
-    "discountCap": 100
+    "discount": "2%"
   },
   {
     "name": "زفات كورد",
@@ -5862,8 +5641,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الألعاب",
     "link": "https://mtjr.at/6b071e9dpz4bf8",
-    "discount": "1%",
-    "discountCap": 10
+    "discount": "1%"
   },
   {
     "name": "شركه فهد خالد بالحمر التجارية",
@@ -7060,8 +6838,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/6aff8ffd3a0w3f",
-    "discount": "10%",
-    "discountCap": 100
+    "discount": "10%"
   },
   {
     "name": "Sultan Perfumes",
@@ -7088,8 +6865,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "التعليم",
     "link": "https://mtjr.at/6aff9210ei8vio",
-    "discount": "20%",
-    "discountCap": 10
+    "discount": "20%"
   },
   {
     "name": "شركة الاداء الحركي",
@@ -7107,8 +6883,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6aff9255lnyl8e",
-    "discount": "10%",
-    "discountCap": 20
+    "discount": "10%"
   },
   {
     "name": "رَقم HR",
@@ -7126,8 +6901,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
     "link": "https://mtjr.at/6aff93a1pk43tp",
-    "discount": "10%",
-    "discountCap": 15
+    "discount": "10%"
   },
   {
     "name": "Rimless",
@@ -7163,8 +6937,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "التعليم",
     "link": "https://mtjr.at/6aff9412koo6xf",
-    "discount": "10%",
-    "discountCap": 999
+    "discount": "10%"
   },
   {
     "name": "ملازم تسهيلات",
@@ -7191,8 +6964,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "المنتجات الرقميه والاشتراكات",
     "link": "https://mtjr.at/6b0c2ca5lr6zf5",
-    "discount": "10%",
-    "discountCap": 10
+    "discount": "10%"
   },
   {
     "name": "Mo3lem",
@@ -7201,8 +6973,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الرياضة واللياقة",
     "link": "https://mtjr.at/6b0c2ca69lekny",
-    "discount": "10%",
-    "discountCap": 50
+    "discount": "10%"
   },
   {
     "name": "تطوير الحقائب التدريبية",
@@ -7238,8 +7009,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/6b0c2cb9m5h006",
-    "discount": "10%",
-    "discountCap": 150
+    "discount": "10%"
   },
   {
     "name": "مهرة للعطور - من طويق إلى العالم",
@@ -7266,8 +7036,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الطباعة والقرطاسية",
     "link": "https://mtjr.at/6b0c64c9d44t1w",
-    "discount": "5%",
-    "discountCap": 200
+    "discount": "5%"
   },
   {
     "name": "Healthy Arabians",
@@ -7294,8 +7063,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "المجوهرات والاكسسوارات",
     "link": "https://mtjr.at/6b0c64defoss3q",
-    "discount": "15%",
-    "discountCap": 50
+    "discount": "15%"
   },
   {
     "name": "ارجوان الجزيرة للعود",
@@ -7322,8 +7090,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/6b0c64f6405e83",
-    "discount": "5%",
-    "discountCap": 50
+    "discount": "5%"
   },
   {
     "name": "JR7",
@@ -7332,8 +7099,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الرياضة واللياقة",
     "link": "https://mtjr.at/6b0c64fdlxd12t",
-    "discount": "5%",
-    "discountCap": 10
+    "discount": "5%"
   },
   {
     "name": "متجر سدايم",
@@ -7351,8 +7117,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/6b0c8f4a8fj3bb",
-    "discount": "5%",
-    "discountCap": 100
+    "discount": "5%"
   },
   {
     "name": "LAXEN",
@@ -7361,8 +7126,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الألعاب",
     "link": "https://mtjr.at/6b0c8f4em4badz",
-    "discount": "20%",
-    "discountCap": 21
+    "discount": "20%"
   },
   {
     "name": "LIGHT NIGHT",
@@ -7371,8 +7135,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الديكور والاضاءه",
     "link": "https://mtjr.at/6b0c8f550xci80",
-    "discount": "10%",
-    "discountCap": 100
+    "discount": "10%"
   },
   {
     "name": "SEDRA GLAM",
@@ -7381,8 +7144,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
     "link": "https://mtjr.at/6b0c8f59vq58vo",
-    "discount": "15%",
-    "discountCap": 250
+    "discount": "15%"
   },
   {
     "name": "متجر حروف النسيج",
@@ -7391,8 +7153,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/6b0c8f5d772ylr",
-    "discount": "10%",
-    "discountCap": 500
+    "discount": "10%"
   },
   {
     "name": "دار أثر للنشر والتوزيع",
@@ -7401,8 +7162,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/6b0c8f642dzbpc",
-    "discount": "15%",
-    "discountCap": 500
+    "discount": "15%"
   },
   {
     "name": "O’rig",
@@ -7411,8 +7171,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الهدايا والورود",
     "link": "https://mtjr.at/6b0c8f67tqt5wg",
-    "discount": "5%",
-    "discountCap": 300
+    "discount": "5%"
   },
   {
     "name": "Healthstore",
@@ -7430,7 +7189,6 @@
     "mainCategory": "المتاجر",
     "subCategory": "الرياضة واللياقة",
     "link": "https://mtjr.at/6b0c8f99i1hzya",
-    "discount": "10%",
-    "discountCap": 100
+    "discount": "10%"
   }
 ]
