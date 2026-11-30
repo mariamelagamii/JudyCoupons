@@ -25,18 +25,28 @@ async function loadOffers() {
   filterData();
 }
 
+// ترتيب مجالات الثيمات (من تصنيفات متجر ثيمات سلة)
+const THEME_ORDER = [
+  "الأزياء والعبايات", "العطور والتجميل", "المجوهرات والإكسسوارات", "الهدايا والإكسسوارات", "الإلكترونيات",
+  "المنزل والديكور", "الأغذية والتمور", "المطاعم والقهوة", "المنتجات الرقمية", "التعليم والكتب",
+  "الصحة واللياقة", "الحيوانات الأليفة", "السيارات", "الألعاب", "الخدمات", "صفحات الهبوط والإضافات", "متعدد الأنشطة",
+];
+
+// أزرار المجالات للقسم المختار (المتاجر أو الثيمات)؛ تختفي لو القسم ما فيه أكثر من مجال
 function buildSubButtons() {
   const box = document.getElementById("categories");
   const counts = {};
+  const order = selectedMain === "الثيمات" ? THEME_ORDER : SUB_ORDER;
   allOffers
-    .filter((o) => o.mainCategory === "المتاجر")
+    .filter((o) => o.mainCategory === selectedMain)
     .forEach((o) => (counts[o.subCategory || "آخرى"] = (counts[o.subCategory || "آخرى"] || 0) + 1));
   const subs = Object.keys(counts).sort((a, b) => {
-    const ia = SUB_ORDER.indexOf(a), ib = SUB_ORDER.indexOf(b);
+    const ia = order.indexOf(a), ib = order.indexOf(b);
     if (a === "آخرى") return 1;
     if (b === "آخرى") return -1;
     return (ia < 0 ? 98 : ia) - (ib < 0 ? 98 : ib);
   });
+  document.getElementById("subWrapper").style.display = subs.length > 1 ? "flex" : "none";
   box.innerHTML =
     `<button class="active" data-sub="all">الكل</button>` +
     subs.map((s) => `<button data-sub="${esc(s)}">${esc(s)}</button>`).join("");
@@ -91,7 +101,7 @@ function showMore() {
 
 function filterData() {
   let filtered = allOffers.filter((o) => o.mainCategory === selectedMain);
-  if (selectedMain === "المتاجر" && selectedSub !== "all") {
+  if (selectedSub !== "all") {
     filtered = filtered.filter((o) => (o.subCategory || "آخرى") === selectedSub);
   }
   if (searchText) {
@@ -108,8 +118,7 @@ document.querySelectorAll(".main-categories button").forEach((btn) => {
     btn.classList.add("active");
     selectedMain = btn.dataset.main;
     selectedSub = "all";
-    document.querySelectorAll("#categories button").forEach((b) => b.classList.toggle("active", b.dataset.sub === "all"));
-    document.getElementById("subWrapper").style.display = selectedMain === "المتاجر" ? "flex" : "none";
+    buildSubButtons();
     filterData();
   });
 });
