@@ -39,7 +39,7 @@ function buildSubButtons() {
   const order = selectedMain === "الثيمات" ? THEME_ORDER : SUB_ORDER;
   allOffers
     .filter((o) => o.mainCategory === selectedMain)
-    .forEach((o) => (counts[o.subCategory || "آخرى"] = (counts[o.subCategory || "آخرى"] || 0) + 1));
+    .forEach((o) => [o.subCategory || "آخرى", ...(o.pinIn || [])].forEach((s) => (counts[s] = (counts[s] || 0) + 1)));
   const subs = Object.keys(counts).sort((a, b) => {
     const ia = order.indexOf(a), ib = order.indexOf(b);
     if (a === "آخرى") return 1;
@@ -108,7 +108,10 @@ function showMore() {
 function filterData() {
   let filtered = allOffers.filter((o) => o.mainCategory === selectedMain);
   if (selectedSub !== "all") {
-    filtered = filtered.filter((o) => (o.subCategory || "آخرى") === selectedSub);
+    // pinIn: يظهر في هالمجالات كمان وأول واحد فيها (مثل ثيم أروماتك، طلبها 2026-11-30)
+    const pin = (o) => (o.pinIn || []).includes(selectedSub);
+    filtered = filtered.filter((o) => (o.subCategory || "آخرى") === selectedSub || pin(o));
+    filtered = [...filtered.filter(pin), ...filtered.filter((o) => !pin(o))];
   }
   if (searchText) {
     const q = searchText.toLowerCase();

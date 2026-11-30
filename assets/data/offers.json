@@ -22,7 +22,11 @@
     "mainCategory": "الثيمات",
     "subCategory": "العطور والتجميل",
     "link": "https://mtjr.at/6aa8111bhxdhek",
-    "discount": "25%"
+    "discount": "25%",
+    "pinIn": [
+      "العطور والتجميل",
+      "الأزياء والعبايات"
+    ]
   },
   {
     "name": "ثيم سيليا",
