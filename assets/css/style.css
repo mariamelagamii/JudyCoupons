@@ -799,7 +799,7 @@ img {
   position: relative;
   padding: 120px 0 0;
   color: var(--white);
-  background: linear-gradient(120deg, #5054dd, #636af1 54%, #697fea);
+  background: linear-gradient(120deg, #4743cf, #4f52db 54%, #5158d6); /* darker 2026-12-05: white text passes AA contrast */
   overflow: hidden;
 }
 
@@ -833,7 +833,7 @@ img {
 .footer-brand p {
   max-width: 320px;
   margin: 0;
-  color: rgba(255, 255, 255, 0.82);
+  color: rgba(255, 255, 255, 0.94);
   line-height: 1.9;
   font-size: 14px;
 }
@@ -855,8 +855,8 @@ img {
   gap: 7px;
   padding: 9px 13px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.14);
-  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.22);
   font-size: 13px;
   transition: 0.25s ease;
 }
