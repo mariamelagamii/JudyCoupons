@@ -6800,15 +6800,6 @@
     "discount": "10%"
   },
   {
-    "name": "ملازم تسهيلات",
-    "code": "L6HSL",
-    "image": "https://cdn.salla.sa/xXbPw/hZDfnXeVp4TIa6BMUNrr7usIDEEat2YrUOIjXZtK.jpg",
-    "mainCategory": "المتاجر",
-    "subCategory": "القهوه والمحاصيل",
-    "link": "https://mtjr.at/6aff9463pg0uyg",
-    "discount": "10%"
-  },
-  {
     "name": "CUTECCI",
     "code": "YNTZN",
     "image": "https://cdn.salla.sa/OPmmz/1yai3PBHsnrdeQmLFmzBlwnRxvLCrMqC7l4MKoIc.png",
@@ -6933,15 +6924,6 @@
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b0c64efytymxy",
     "discount": "35 ريال"
-  },
-  {
-    "name": "Aziz",
-    "code": "MKQMQ",
-    "image": "https://cdn.files.salla.network/theme/725387045/1ec5089c-fe21-4ede-bc5b-5faf1d7ea571.webp",
-    "mainCategory": "المتاجر",
-    "subCategory": "العطور والعود",
-    "link": "https://mtjr.at/6b0c64f6405e83",
-    "discount": "5%"
   },
   {
     "name": "JR7",
@@ -8218,15 +8200,6 @@
     "subCategory": "الكترونيات",
     "link": "https://mtjr.at/6b0cfb3f5n36ru",
     "discount": "1%"
-  },
-  {
-    "name": "LUCCELLO BAGS",
-    "code": "XGPNO",
-    "image": "https://cdn.files.salla.network/other/213733657/b4a91292-c5c7-40fb-a625-948cb824d61d-original.webp",
-    "mainCategory": "المتاجر",
-    "subCategory": "الأزياء",
-    "link": "https://mtjr.at/6b0cfb43u5edhz",
-    "discount": "21 ريال"
   },
   {
     "name": "لحظة شوكلاته",
@@ -12248,15 +12221,6 @@
     "discount": "10%"
   },
   {
-    "name": "عبايات هنَّ",
-    "code": "EFLN3",
-    "image": "https://cdn.files.salla.network/other/1529119055/fcd5283d-e5b5-4fa0-b0ac-4283f821b9b1-standard.webp",
-    "mainCategory": "المتاجر",
-    "subCategory": "الأزياء",
-    "link": "https://mtjr.at/6aff9244yr9l0v",
-    "discount": "50%"
-  },
-  {
     "name": "متجر رايات",
     "code": "FJQOA",
     "image": "https://cdn.salla.sa/FOEJZLFPjzqEzGq33Qa2o9si6Gp5VQ5wE4lzAJ2J.jpeg",
@@ -14768,15 +14732,6 @@
     "discount": "20%"
   },
   {
-    "name": "إيرا",
-    "code": "FAPY4",
-    "image": "https://cdn.files.salla.network/theme/1416005520/c61e5494-8690-488c-bb6a-7008724f8606.webp",
-    "mainCategory": "المتاجر",
-    "subCategory": "العطور والعود",
-    "link": "https://mtjr.at/6aff90e078dwd1",
-    "discount": "20%"
-  },
-  {
     "name": "بلالين مرة كتير - BMK",
     "code": "DLS7S",
     "image": "https://cdn.salla.sa/gXxpE/q8UubuwEgJ05CHLHKrgrNooUrym8zoXh2Stjxxid.png",
@@ -14900,15 +14855,6 @@
     "mainCategory": "المتاجر",
     "subCategory": "المنتجات الرقميه والاشتراكات",
     "link": "https://mtjr.at/6b0f28f6rlcjja",
-    "discount": "20%"
-  },
-  {
-    "name": "وضاء",
-    "code": "IBR4A",
-    "image": "https://cdn.salla.sa/xVYxg/P4Tl4DULRVW6Yzxi4Mbn8qESMf8wMClxeQNF6gmi.png",
-    "mainCategory": "المتاجر",
-    "subCategory": "العطور والعود",
-    "link": "https://mtjr.at/6b0f2917780b4p",
     "discount": "20%"
   },
   {
@@ -15207,5 +15153,896 @@
     "subCategory": "الكترونيات",
     "link": "https://mtjr.at/6aff8ecc0gap5v",
     "discount": "10%"
+  },
+  {
+    "name": "المعيار الرقمي",
+    "code": "N6GX0",
+    "image": "https://cdn.files.salla.network/other/794835940/cb5ce8aa-f962-41be-885c-d94b877e5730-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "المنتجات الرقميه والاشتراكات",
+    "link": "https://mtjr.at/6b13ff87mytpew",
+    "discount": "10%"
+  },
+  {
+    "name": "عطور لاغوس",
+    "code": "35IIO",
+    "image": "https://cdn.files.salla.network/other/1350501691/0c204411-1db2-4796-bdea-10ce1087e894-standard.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "العطور والعود",
+    "link": "https://mtjr.at/6b13ffa9m77pgu",
+    "discount": "10%"
+  },
+  {
+    "name": "Beauty wear",
+    "code": "JXY2K",
+    "image": "https://cdn.salla.sa/PyRyg/gpQkAiButngIUXdR5dROyCSl0UQSkrFD0BTWk5j4.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "العناية والتجميل",
+    "link": "https://mtjr.at/6b13ffc4omhb2s",
+    "discount": "10%"
+  },
+  {
+    "name": "ليوبارد عود | LEOPARD OUD",
+    "code": "ZZ6RA",
+    "image": "https://cdn.salla.sa/pQRnor/kUA9c6oqZsLuJkAB6PodQwNAdjRLHeZfluvVKTOv.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "العطور والعود",
+    "link": "https://mtjr.at/6b13ffe37sokfx",
+    "discount": "20%"
+  },
+  {
+    "name": "محمصة نورث واي",
+    "code": "SWLTJ",
+    "image": "https://cdn.salla.sa/brNrn/XVOUDjPKrplk3Ev0qd3G93KPK5oKOXIUQowgaWsz.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "القهوه والمحاصيل",
+    "link": "https://mtjr.at/6b140004mq40d6",
+    "discount": "8%"
+  },
+  {
+    "name": "دارة",
+    "code": "F4WOL",
+    "image": "https://cdn.salla.sa/PdpnAz/EyxIg8txb0xJgkAPJpMN7z5AeNzx32rb8QO0ECI0.jpg",
+    "mainCategory": "المتاجر",
+    "subCategory": "التعليم",
+    "link": "https://mtjr.at/6b1400207fsbl5",
+    "discount": "15%"
+  },
+  {
+    "name": "بيلا | جسم أنثوي ✨",
+    "code": "5A5AG",
+    "image": "https://cdn.files.salla.network/other/558957708/438f30b6-a51d-4814-959f-cd473a2b06c4-standard.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "آخرى",
+    "link": "https://mtjr.at/6b140041j40j02",
+    "discount": "10%"
+  },
+  {
+    "name": "حكاية كوكيز🍪",
+    "code": "RUNQZ",
+    "image": "https://cdn.files.salla.network/theme/1033765537/771106d7-65f4-47a4-95d4-66f874db6689.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأغذية",
+    "link": "https://mtjr.at/6b14005f5x10uf",
+    "discount": "10%"
+  },
+  {
+    "name": "quickdeal-kas",
+    "code": "CLNPC",
+    "image": "https://cdn.salla.sa/BDbKa/kry4NZsoCzcL7EPBUGQM16hkeQZ4GljUfDTTLlmS.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "العناية والتجميل",
+    "link": "https://mtjr.at/6b14008458ccrn",
+    "discount": "5%"
+  },
+  {
+    "name": "مسار المحترف",
+    "code": "AKGTR",
+    "image": "https://cdn.files.salla.network/theme/419735232/6583897e-3db3-4aee-a01e-3131a3dab311-standard.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "آخرى",
+    "link": "https://mtjr.at/6b1400a2iejtid",
+    "discount": "15%"
+  },
+  {
+    "name": "زهراء",
+    "code": "P8IX3",
+    "image": "https://cdn.files.salla.network/theme/1685017922/a046859d-8cf3-4b18-9f9f-fd96494f3750-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأزياء",
+    "link": "https://mtjr.at/6aff90a6ko04zv",
+    "discount": "10%"
+  },
+  {
+    "name": "Non cake",
+    "code": "UPV1B",
+    "image": "https://cdn.salla.sa/AzeEGO/bXKXi6uVoimThazpgnVOa5dSfM4C0jbSrGf0dGGX.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأغذية",
+    "link": "https://mtjr.at/6b1400c6eddks2",
+    "discount": "5%"
+  },
+  {
+    "name": "CACTUS",
+    "code": "MLWJC",
+    "image": "https://cdn.salla.sa/NKqyzb/zVsEtBywg5VsKinv53Wc7UwgpV4Usq52C1t4xesQ.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "العطور والعود",
+    "link": "https://mtjr.at/6b1400e2ndbo0q",
+    "discount": "10%"
+  },
+  {
+    "name": "هِرتي Herty",
+    "code": "SJV3C",
+    "image": "https://cdn.files.salla.network/theme/692636725/a074158b-2589-486e-b9d3-eb27f9811108-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "الحيوانات الأليفة",
+    "link": "https://mtjr.at/6b1400fbvyzdz8",
+    "discount": "10%"
+  },
+  {
+    "name": "Pure Aroma",
+    "code": "KZFCJ",
+    "image": "https://cdn.salla.sa/mQpzrY/iwWgp8mZeaDP2hw2wG7M6jiCnn3jfG48z1ln3BV2.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "العطور والعود",
+    "link": "https://mtjr.at/6b140116j92z6o",
+    "discount": "5%"
+  },
+  {
+    "name": "مسباح الحجاز",
+    "code": "SQG0W",
+    "image": "https://cdn.salla.sa/wWOvqe/eK70BWqhdme50nSWDMOC5CHFaX33YHiT09IOX5VM.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "آخرى",
+    "link": "https://mtjr.at/6b140135ca16wk",
+    "discount": "25%"
+  },
+  {
+    "name": "فكر و تطوّر",
+    "code": "UWASF",
+    "image": "https://cdn.files.salla.network/other/983952954/fa033733-0da6-471b-8177-aa0eb4853a7e-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "المنتجات الرقميه والاشتراكات",
+    "link": "https://mtjr.at/6b14015209h8qn",
+    "discount": "10%"
+  },
+  {
+    "name": "ارجيفيت نمو",
+    "code": "XEODI",
+    "image": "https://cdn.salla.sa/GYKZgb/1s3tfCmZ9KInYbpj8HLvhlbRrCZsEFUyPrObVtC2.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "الرياضة واللياقة",
+    "link": "https://mtjr.at/6b140175zl8btu",
+    "discount": "10 ريال"
+  },
+  {
+    "name": "آسان",
+    "code": "S4OE0",
+    "image": "https://cdn.salla.sa/bRZyXz/1fd901d3-402f-4c61-8d74-eddbe9f35ca7-500x500-imwjJOdbU4fRH30vg9j9cPvAHf8WZydz2lxJIp4m.jpg",
+    "mainCategory": "المتاجر",
+    "subCategory": "آخرى",
+    "link": "https://mtjr.at/6b1401b875mivv",
+    "discount": "10%"
+  },
+  {
+    "name": "فكره | Fekraah",
+    "code": "XDNLW",
+    "image": "https://cdn.salla.sa/RAOaGy/CaZlb2KbjyVCCVgDA1NOB76EPHBEUmOlqJjV17YD.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأزياء",
+    "link": "https://mtjr.at/6b1401d9q798ku",
+    "discount": "10%"
+  },
+  {
+    "name": "ريحانه بنت  الهيلا",
+    "code": "MYNEM",
+    "image": "https://cdn.files.salla.network/theme/1713420225/af774c2e-d439-4df2-883c-5e0973b0d6ef.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "القهوه والمحاصيل",
+    "link": "https://mtjr.at/6b1401febbwfzr",
+    "discount": "15%"
+  },
+  {
+    "name": "نولو - Nolo",
+    "code": "0U2LI",
+    "image": "https://cdn.salla.sa/lGYrEj/stores/logos/2dcmu6HpmqRrqQsR8EeTSE8Q3jtv5Jndb3uyFvqp.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأغذية",
+    "link": "https://mtjr.at/6b140219wy34hf",
+    "discount": "10%"
+  },
+  {
+    "name": "Octo",
+    "code": "XX8LY",
+    "image": "https://cdn.salla.sa/RAjDBy/stores/logos/n6JLxb5Ex9cpF9ZmM49kh98N4m6dQUmAFwaCRTfS.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "المنتجات الرقميه والاشتراكات",
+    "link": "https://mtjr.at/6b140235z4egeb",
+    "discount": "20%"
+  },
+  {
+    "name": "مسباح عَتِيق",
+    "code": "0B7ZM",
+    "image": "https://cdn.salla.sa/aaAWO/PGVWbxVHtMSnLOzNAZcJMEvm97pN4VuU1H8TKvEd.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "الهدايا والورود",
+    "link": "https://mtjr.at/6b140278wtw4ne",
+    "discount": "8%"
+  },
+  {
+    "name": "احاسيس عطري",
+    "code": "AFRTN",
+    "image": "https://cdn.salla.sa/BAENN/48BoMjy6S4itEOC9SzUz4EkTplCjFHKhwTix5lpm.jpg",
+    "mainCategory": "المتاجر",
+    "subCategory": "العطور والعود",
+    "link": "https://mtjr.at/6b140296qvekzn",
+    "discount": "10%"
+  },
+  {
+    "name": "Sukari Easy Kw",
+    "code": "T3POZ",
+    "image": "https://cdn.files.salla.network/theme/1823339814/108597f6-921e-440d-a199-a4f03256160a_500x500.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "آخرى",
+    "link": "https://mtjr.at/6b1402b9ejyscd",
+    "discount": "10%"
+  },
+  {
+    "name": "قهوة الريم",
+    "code": "SUADA",
+    "image": "https://cdn.salla.sa/Rldxj/6JKpIXjsBfujNawKqVo7LMuPc1L0qrkNVJ7maDwD.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "القهوه والمحاصيل",
+    "link": "https://mtjr.at/6b1402d7ud7esz",
+    "discount": "5%"
+  },
+  {
+    "name": "Hubislab",
+    "code": "YIXCV",
+    "image": "https://cdn.salla.sa/KjqErg/stores/logos/QB2M6Eyno8QBZyccFb3DvRzOZnUKl7wjEcOigsu4.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "العناية والتجميل",
+    "link": "https://mtjr.at/6b1402fffip34u",
+    "discount": "15%"
+  },
+  {
+    "name": "أوس",
+    "code": "CCE48",
+    "image": "https://cdn.salla.sa/bXNZA/eBODChLiGZeAqNxSuJwj0hH9QG2Zsi0eS8IuFG4y.jpg",
+    "mainCategory": "المتاجر",
+    "subCategory": "القهوه والمحاصيل",
+    "link": "https://mtjr.at/6b14033fv9yge0",
+    "discount": "15%"
+  },
+  {
+    "name": "jandul.boutique",
+    "code": "LK4A6",
+    "image": "https://cdn.files.salla.network/other/1442379950/02fe8d83-a4b0-46b5-954b-1b31217e2cd6-standard.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأزياء",
+    "link": "https://mtjr.at/6aff8f4fjxtuv7",
+    "discount": "15%"
+  },
+  {
+    "name": "مشروب الجمال | 𝓑𝓑 𝓗𝓘𝓟",
+    "code": "3KBOF",
+    "image": "https://cdn.files.salla.network/theme/444286098/38532948-1a8a-4c09-aa84-239c87e62e03_304x287.jpeg",
+    "mainCategory": "المتاجر",
+    "subCategory": "التعليم",
+    "link": "https://mtjr.at/6b140360h44b8g",
+    "discount": "5%"
+  },
+  {
+    "name": "أُنس العود - ONS OUD",
+    "code": "ZLQJN",
+    "image": "https://cdn.salla.sa/mjNOE/kvUdxMIUd3sbA3BoElO66hpkrzTtrTb6EXVPiD69.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "العطور والعود",
+    "link": "https://mtjr.at/6b14037cr4y6by",
+    "discount": "10%"
+  },
+  {
+    "name": "عبايات المخملية",
+    "code": "TOBFA",
+    "image": "https://cdn.salla.sa/Zygqx/vEDcX9S79YVPFaRIiqDj10Bp1Kj5ANbEUe6M8F86.jpeg",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأزياء",
+    "link": "https://mtjr.at/6b1403a34katcm",
+    "discount": "10%"
+  },
+  {
+    "name": "متجر فالين",
+    "code": "BJFP8",
+    "image": "https://cdn.files.salla.network/theme/1269313251/a9364582-3308-4d06-8f21-6f1e702053d7.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأزياء",
+    "link": "https://mtjr.at/6b1403e40g6b7q",
+    "discount": "10%"
+  },
+  {
+    "name": "بوند شوب",
+    "code": "V3KMZ",
+    "image": "https://cdn.files.salla.network/other/691630566/f6b7a87e-84f8-4cb9-af64-9f91e8a6155c-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "الألعاب",
+    "link": "https://mtjr.at/6b140402octmq0",
+    "discount": "10%"
+  },
+  {
+    "name": "جوي بوتيك",
+    "code": "O5GOP",
+    "image": "https://cdn.salla.sa/ylVWK/ZprawKkKE0SIgp6XktRG1dfxbExTELUOnfFeCjft.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأزياء",
+    "link": "https://mtjr.at/6b14041e3iyc67",
+    "discount": "5%"
+  },
+  {
+    "name": "RZ GLOW",
+    "code": "GINYT",
+    "image": "https://cdn.files.salla.network/theme/652628648/cc01a033-1fb6-463d-8ad0-ff53700e2528-original.jpeg",
+    "mainCategory": "المتاجر",
+    "subCategory": "القهوه والمحاصيل",
+    "link": "https://mtjr.at/6b14043ca0lgu3",
+    "discount": "15 ريال"
+  },
+  {
+    "name": "LOVIE",
+    "code": "YUKNT",
+    "image": "https://cdn.files.salla.network/other/605036954/a60f7be0-9d83-4f33-9cc5-acb6df8fd302-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأغذية",
+    "link": "https://mtjr.at/6b14045bmx4cg5",
+    "discount": "10%"
+  },
+  {
+    "name": "LOLO DREAM",
+    "code": "UEAED",
+    "image": "https://cdn.salla.sa/nbODa/aX6sgDal3A1dZWxs038tr78isiQpxnudpHc3lKpE.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "آخرى",
+    "link": "https://mtjr.at/6b140479b9x2yt",
+    "discount": "3%"
+  },
+  {
+    "name": "لوناسي - Lonacy",
+    "code": "SAOPT",
+    "image": "https://cdn.salla.sa/VpvRq/O2dHrawIFzA7yUobNp1NJ4v1SY34rdWt8mKK8s6n.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "القهوه والمحاصيل",
+    "link": "https://mtjr.at/6b140494pgtbhv",
+    "discount": "10%"
+  },
+  {
+    "name": "VEXOR",
+    "code": "ZNRX1",
+    "image": "https://cdn.files.salla.network/theme/1259754661/2976a5f0-28b0-466a-9f5a-7b8a1052bc75-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "السيارات",
+    "link": "https://mtjr.at/6b1404b99pm1qm",
+    "discount": "10%"
+  },
+  {
+    "name": "لوميَار | Lumiere",
+    "code": "KPSMD",
+    "image": "https://cdn.salla.sa/DGZEBl/b3mOsnCGf2CSILt7Cj1KFBApm07m7YYpgfpJPCL1.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "آخرى",
+    "link": "https://mtjr.at/6b1404daaq2oiw",
+    "discount": "15%"
+  },
+  {
+    "name": "مكتبه المعرفه الاسلامية",
+    "code": "8OAZB",
+    "image": "https://cdn.files.salla.network/other/2049195626/0c1630b3-d518-4d1f-b84f-8b59149def07-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "التعليم",
+    "link": "https://mtjr.at/6b1404fds1k9dy",
+    "discount": "5%"
+  },
+  {
+    "name": "لمسة عناية",
+    "code": "R4CNI",
+    "image": "https://cdn.files.salla.network/theme/463664826/b5c5ed4b-ef57-437c-98da-f16eec77b31c_500x420.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "العناية والتجميل",
+    "link": "https://mtjr.at/6aff9031py3bk1",
+    "discount": "6%"
+  },
+  {
+    "name": "VEAHIMA",
+    "code": "NAX5J",
+    "image": "https://cdn.files.salla.network/theme/559013326/1119f908-3a08-4863-b385-847b55ce6c60-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأزياء",
+    "link": "https://mtjr.at/6b140525yy1pc4",
+    "discount": "3%"
+  },
+  {
+    "name": "AB 3D",
+    "code": "NP8SY",
+    "image": "https://cdn.files.salla.network/other/1131761040/401175ab-98ba-4cd1-b42b-9738dda75ed6-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "الكترونيات",
+    "link": "https://mtjr.at/6b1405666k0aw4",
+    "discount": "12%"
+  },
+  {
+    "name": "NETCH",
+    "code": "YAMQE",
+    "image": "https://cdn.files.salla.network/theme/988332833/360c8a63-567e-444a-9007-6d014c64e02c.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "آخرى",
+    "link": "https://mtjr.at/6b1405843hpihb",
+    "discount": "10%"
+  },
+  {
+    "name": "velvyluxe",
+    "code": "SRLRR",
+    "image": "https://cdn.files.salla.network/theme/1163857931/879fbe03-e322-4c00-947f-100b509cdcf3-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "الصحة والعيادات",
+    "link": "https://mtjr.at/6b1405a5zueu0t",
+    "discount": "15%"
+  },
+  {
+    "name": "Wanya.line",
+    "code": "KL11J",
+    "image": "https://cdn.files.salla.network/other/1979883727/51997d52-e299-4c95-bff1-ada7b46ddac1-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأزياء",
+    "link": "https://mtjr.at/6aff90a6jgixiq",
+    "discount": "15%"
+  },
+  {
+    "name": "مدارّ",
+    "code": "BGFWY",
+    "image": "https://cdn.salla.sa/nEZBEK/stores/logos/FL22E71YYKrrsafIrTBD1am7iOOjSufwYqghdTv4.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأغذية",
+    "link": "https://mtjr.at/6b1405c4y672r8",
+    "discount": "10%"
+  },
+  {
+    "name": "Aᵀ Signature",
+    "code": "NWHV3",
+    "image": "https://cdn.files.salla.network/theme/1476696677/45f66ef5-dd4f-427e-a0c1-2f700213b581_500x333.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "العطور والعود",
+    "link": "https://mtjr.at/6b1405dfkmxrgr",
+    "discount": "10%"
+  },
+  {
+    "name": "VIRELLA | فيريلا",
+    "code": "LQFMC",
+    "image": "https://cdn.files.salla.network/theme/857510979/7b61948f-b037-4556-b4aa-121be82568d5-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "الهدايا والورود",
+    "link": "https://mtjr.at/6b1405fe6joooc",
+    "discount": "10%"
+  },
+  {
+    "name": "جلامورا | glamuora",
+    "code": "2IAZK",
+    "image": "https://cdn.files.salla.network/theme/938977361/1857dd37-1fda-4963-8cbf-cc8fe91aeeea.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأزياء",
+    "link": "https://mtjr.at/6b140619a6xxxd",
+    "discount": "10%"
+  },
+  {
+    "name": "بن عبدالله لبناء الهوية المهنية",
+    "code": "8LGWD",
+    "image": "https://cdn.files.salla.network/theme/1180004086/d765e7dd-0129-45bd-82ff-b0c01e57cba1-original.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "آخرى",
+    "link": "https://mtjr.at/6b14063aue2nhc",
+    "discount": "5%"
+  },
+  {
+    "name": "مناحل المغربي",
+    "code": "JFYQ0",
+    "image": "https://cdn.salla.sa/ENKAv/XS9Fs4HGxS2sWOhWchgi2nSOX2vAqzKmZhZ8QXoM.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "العسل والتمور",
+    "link": "https://mtjr.at/6b14065f2pqvu9",
+    "discount": "15%"
+  },
+  {
+    "name": "SWA | أس دبليو إي",
+    "code": "VG2T9",
+    "image": "https://cdn.files.salla.network/theme/1712515894/b028bd97-b972-4ad2-af7f-5bcbfc3b5ae6.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "القهوه والمحاصيل",
+    "link": "https://mtjr.at/6b14067euzaisk",
+    "discount": "20%"
+  },
+  {
+    "name": "natural rose soap",
+    "code": "SFVT8",
+    "image": "https://cdn.files.salla.network/theme/1476914102/b5625462-dcf9-4edc-9395-e8e69382f26f.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "الصحة والعيادات",
+    "link": "https://mtjr.at/6b14069c0m36tx",
+    "discount": "5%"
+  },
+  {
+    "name": "فيلورا",
+    "code": "RYFW5",
+    "image": "https://cdn.files.salla.network/theme/1263858838/9111c8ac-5e0f-4e20-b372-397c915e8070.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "الصحة والعيادات",
+    "link": "https://mtjr.at/6b1406b8d2ovw4",
+    "discount": "5%"
+  },
+  {
+    "name": "DFLIX",
+    "code": "ATILM",
+    "image": "https://cdn.files.salla.network/other/1553811615/fab21ce9-4daa-4bd1-9e1e-188ad98713d9-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "المنتجات الرقميه والاشتراكات",
+    "link": "https://mtjr.at/6b1406d9q5d4kh",
+    "discount": "5%"
+  },
+  {
+    "name": "MOHA TRAVEL",
+    "code": "MFGJQ",
+    "image": "https://cdn.files.salla.network/theme/1176237690/baba4d2c-1391-4975-9fd2-498acd9dd99e_500x276.jpeg",
+    "mainCategory": "المتاجر",
+    "subCategory": "التعليم",
+    "link": "https://mtjr.at/6aff9188ji97zg",
+    "discount": "20%"
+  },
+  {
+    "name": "RIA CARE",
+    "code": "WMIHP",
+    "image": "https://cdn.salla.sa/zoyVq/FI9ZS4GjVShpGULkHXiX64YEOxFHWZc1vfuUgsqc.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "العناية والتجميل",
+    "link": "https://mtjr.at/6b1406feb2ex37",
+    "discount": "10%"
+  },
+  {
+    "name": "مولودي | Molody",
+    "code": "KWDVN",
+    "image": "https://cdn.salla.sa/RAarzv/K8qlV8l8mqhQ3HHKFjrswBe6MqSePdEJBPYblnwO.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "الألعاب",
+    "link": "https://mtjr.at/6b14071f78u770",
+    "discount": "5%"
+  },
+  {
+    "name": "الفن المصري لتنجيد وتكنولوجيا السيارات",
+    "code": "JCZ8Z",
+    "image": "https://cdn.salla.sa/LjaJ/YqJP2NuaHjkliTJphF42N4AD4NqgEDDugkfSavsF.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "السيارات",
+    "link": "https://mtjr.at/6b140738fyh6hq",
+    "discount": "20%"
+  },
+  {
+    "name": "متفرد",
+    "code": "BO6L1",
+    "image": "https://cdn.salla.sa/pWrWz/Skbs9e2xxNMqIMRaJMX6gJ2S67szEpIh3L3oaHZu.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "الهدايا والورود",
+    "link": "https://mtjr.at/6b140753kn32jd",
+    "discount": "15%"
+  },
+  {
+    "name": "Oud imperium",
+    "code": "CILGP",
+    "image": "https://cdn.files.salla.network/theme/702829452/84f7a8b0-a544-4544-8009-18e10a37eb10.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "العطور والعود",
+    "link": "https://mtjr.at/6aff8ec77o7i55",
+    "discount": "25%"
+  },
+  {
+    "name": "شارع 87",
+    "code": "7MNHM",
+    "image": "https://cdn.files.salla.network/other/1015051379/87c81439-082d-475c-9aa1-dc0275f8e5ef-standard.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "القهوه والمحاصيل",
+    "link": "https://mtjr.at/6b140775yd4jts",
+    "discount": "10%"
+  },
+  {
+    "name": "Balontastic",
+    "code": "QGJZE",
+    "image": "https://cdn.salla.sa/VqERBv/Rj2ZLZTFXMO2OOgDxlkNBR8nzLtqQIsImWkwpBwZ.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "الديكور والاضاءه",
+    "link": "https://mtjr.at/6b1407900kb3ce",
+    "discount": "8%"
+  },
+  {
+    "name": "Morea Care",
+    "code": "7CJE2",
+    "image": "https://cdn.files.salla.network/other/1453273341/57bca5b1-12d6-4364-b1a0-a6192de0b822-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "العناية والتجميل",
+    "link": "https://mtjr.at/6b1407b22p43tt",
+    "discount": "20%"
+  },
+  {
+    "name": "الأول للسبح",
+    "code": "4VJ4V",
+    "image": "https://cdn.files.salla.network/theme/552014765/20204e10-e8bc-49a2-be3d-ed7b9fb443b8.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "العسل والتمور",
+    "link": "https://mtjr.at/6b1407cdd83fvw",
+    "discount": "15%"
+  },
+  {
+    "name": "malabar oud - مالابار عود",
+    "code": "MYEN6",
+    "image": "https://cdn.files.salla.network/theme/1997358229/2ec8167a-1a82-49ab-bbb8-d87009106438.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "العطور والعود",
+    "link": "https://mtjr.at/6b1407efblc7xi",
+    "discount": "10%"
+  },
+  {
+    "name": "Doughtreesa دوتري",
+    "code": "YZTLD",
+    "image": "https://cdn.salla.sa/ePOagp/BawKGRkoPx8pRcivZLUlc3HSPKbJAJxoO5WVrRlM.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأغذية",
+    "link": "https://mtjr.at/6b14080d11pa5k",
+    "discount": "13%"
+  },
+  {
+    "name": "الفيصل",
+    "code": "XLGWY",
+    "image": "https://cdn.files.salla.network/other/1837195253/3ae9c189-272e-4d9f-8826-2040a89e5ed5-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "آخرى",
+    "link": "https://mtjr.at/6b140828k8j2sc",
+    "discount": "5%"
+  },
+  {
+    "name": "دخوني غير",
+    "code": "FYDBN",
+    "image": "https://cdn.files.salla.network/other/682012505/040a923f-eba0-42cd-83fc-97651c2593b5-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "العطور والعود",
+    "link": "https://mtjr.at/6aff913armqbg4",
+    "discount": "15%"
+  },
+  {
+    "name": "رفاد العود",
+    "code": "APTB6",
+    "image": "https://cdn.salla.sa/QdBgAG/XAAknlud2DeY1VlIJkiAWFp74kVoykySgP0WYYZv.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "العطور والعود",
+    "link": "https://mtjr.at/6b14084d4ub76c",
+    "discount": "15%"
+  },
+  {
+    "name": "شاي جمرتين",
+    "code": "PHAAZ",
+    "image": "https://cdn.salla.sa/dPWoov/oH5zrDI45sRXlqOdncFAUVECywidzOsVE6MmnXoK.jpg",
+    "mainCategory": "المتاجر",
+    "subCategory": "القهوه والمحاصيل",
+    "link": "https://mtjr.at/6b140868mwlf7w",
+    "discount": "15%"
+  },
+  {
+    "name": "AlJawharaBeauty",
+    "code": "2WWZZ",
+    "image": "https://cdn.salla.sa/mQyWGG/STQlYySEWhcbnbAdNM3FzRKfeZRYMgyR8HORzxYV.jpg",
+    "mainCategory": "المتاجر",
+    "subCategory": "العناية والتجميل",
+    "link": "https://mtjr.at/6b140884n8y952",
+    "discount": "20%"
+  },
+  {
+    "name": "الرائع للاتصالات",
+    "code": "RKRUK",
+    "image": "https://cdn.salla.sa/dzgvo/iG9ac7ic2UBPtTHGriQXGUL1jORTJ3iMW45D8PlV.jpg",
+    "mainCategory": "المتاجر",
+    "subCategory": "الكترونيات",
+    "link": "https://mtjr.at/6b1408a7avvsjn",
+    "discount": "25%"
+  },
+  {
+    "name": "تصميمك المميز للطباعة",
+    "code": "BFMAE",
+    "image": "https://cdn.salla.sa/BrmWq/ScAoRWTRCzRVjFJYdO6Y11BcYfnEvEPLi4hx7MrY.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "الطباعة والقرطاسية",
+    "link": "https://mtjr.at/6b1408cca5yuvs",
+    "discount": "15%"
+  },
+  {
+    "name": "تينا آرت",
+    "code": "EXXCE",
+    "image": "https://cdn.salla.sa/EZKzyR/jKh5BqOZ4Okutvdnqf51QV4xgcDMUyWOF1MNDLIw.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "الهدايا والورود",
+    "link": "https://mtjr.at/6b1408eaxc82eo",
+    "discount": "3 ريال"
+  },
+  {
+    "name": "قَـطرة",
+    "code": "XROSX",
+    "image": "https://cdn.salla.sa/oneRNO/MpfjaF841cNDxNJ8BlCWJix5CAB98U7rkhPQLq5Q.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "العناية والتجميل",
+    "link": "https://mtjr.at/6b1409063q2caf",
+    "discount": "10%"
+  },
+  {
+    "name": "زورن للعناية | ZUREN 🌿",
+    "code": "CAVW4",
+    "image": "https://cdn.files.salla.network/other/1135818538/ae018533-2c59-4ab5-9361-12c704f8117b-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "العناية والتجميل",
+    "link": "https://mtjr.at/6b14092adzx7u4",
+    "discount": "2%"
+  },
+  {
+    "name": "STARKER WILLE",
+    "code": "STO1Y",
+    "image": "https://cdn.files.salla.network/theme/2030997151/4972ea83-f86d-408f-a8fb-2651d7028f14.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "العناية والتجميل",
+    "link": "https://mtjr.at/6b140949kip3ji",
+    "discount": "20%"
+  },
+  {
+    "name": "Tammet",
+    "code": "SNQXC",
+    "image": "https://cdn.salla.sa/YgNagj/V8Ajbz8vLqm6SXVm0iuQpAXbMk1usfJ9PZM7GX8s.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "الصحة والعيادات",
+    "link": "https://mtjr.at/6b1409671gxuho",
+    "discount": "5%"
+  },
+  {
+    "name": "أناقة VIP",
+    "code": "7YIEV",
+    "image": "https://cdn.salla.sa/xANOnb/OYkqe22IquahUMrNmUkhNFpWkyZJQXoekO5rMdqK.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأزياء",
+    "link": "https://mtjr.at/6b140988ljo1kh",
+    "discount": "20%"
+  },
+  {
+    "name": "قاشيلا - Gashilla",
+    "code": "QRGGG",
+    "image": "https://cdn.salla.sa/dPKabl/hI0Q2dWiUciUcuWFMPAXujFVaaz3aoIoTMV5Fvrp.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "العناية والتجميل",
+    "link": "https://mtjr.at/6aff8ed54mrzkr",
+    "discount": "10%"
+  },
+  {
+    "name": "Cimilre",
+    "code": "9APNU",
+    "image": "https://cdn.files.salla.network/other/73508404/5a29fc3e-1ee3-433a-98e6-93ae5241fd18-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "الكترونيات",
+    "link": "https://mtjr.at/6b1409a4479c2h",
+    "discount": "10%"
+  },
+  {
+    "name": "Granola and more",
+    "code": "SGHOU",
+    "image": "https://cdn.salla.sa/OdnR/KYhBzb8PSVvWN3poK0Cdmqsj0Mlv4fCl2CZ0HhnP.jpg",
+    "mainCategory": "المتاجر",
+    "subCategory": "العسل والتمور",
+    "link": "https://mtjr.at/6b1409bf9esl3o",
+    "discount": "10%"
+  },
+  {
+    "name": "Travelerhubstore",
+    "code": "2829G",
+    "image": "https://cdn.salla.sa/gZAPYO/K601eA9hqjFlSriqPwk9skmmvYFS3lNqFrHexSkS.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "آخرى",
+    "link": "https://mtjr.at/6b1409dbmfyyoa",
+    "discount": "15%"
+  },
+  {
+    "name": "MLMS",
+    "code": "KQLGQ",
+    "image": "https://cdn.salla.sa/AbPYY/wOqYuVE1GFuu23hzpuwxAhkuJ0b4GAoZEOnIwYb3.jpg",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأزياء",
+    "link": "https://mtjr.at/6b1409ff4uma5m",
+    "discount": "30%"
+  },
+  {
+    "name": "darkhulood.sa",
+    "code": "RWWCA",
+    "image": "https://cdn.files.salla.network/other/471754669/2a726180-c67e-483c-94ed-805cbb69871d-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأزياء",
+    "link": "https://mtjr.at/6b140a210jjpgy",
+    "discount": "5%"
+  },
+  {
+    "name": "زد فايبز - ZVIBZ",
+    "code": "820AR",
+    "image": "https://cdn.files.salla.network/other/109683587/6e28597f-05b3-4a49-9a76-c086aed4bdc2-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "آخرى",
+    "link": "https://mtjr.at/6b140a3fekvp30",
+    "discount": "10%"
+  },
+  {
+    "name": "متجرالورود البيضاء",
+    "code": "RKFWZ",
+    "image": "https://cdn.salla.sa/RKWly/Sc75er2sjJK4TiqZIoRjpki3ZMS8PqlWlZosuD10.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأزياء",
+    "link": "https://mtjr.at/6b140a5b7cnsoy",
+    "discount": "12%"
+  },
+  {
+    "name": "الخالد للطيب",
+    "code": "QYW1Q",
+    "image": "https://cdn.salla.sa/PvNqn/J2ePpVuQYRdvvKFdO4kN5ENwIgUhOXRLcJQJBXOI.jpg",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأزياء",
+    "link": "https://mtjr.at/6b140a79jyw7ug",
+    "discount": "10%"
+  },
+  {
+    "name": "Purinity",
+    "code": "AJNEZ",
+    "image": "https://cdn.files.salla.network/theme/787621927/95ba0dd1-544b-476e-8f85-6bdfbb206b89.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "آخرى",
+    "link": "https://mtjr.at/6b140a94vn43y8",
+    "discount": "5%"
+  },
+  {
+    "name": "رُواء كير",
+    "code": "3BY02",
+    "image": "https://cdn.files.salla.network/other/402470047/9977863d-ae01-435a-8e1f-21d618c7ff37-original.jpeg",
+    "mainCategory": "المتاجر",
+    "subCategory": "آخرى",
+    "link": "https://mtjr.at/6b140ad9b1hadi",
+    "discount": "15%"
+  },
+  {
+    "name": "تكاوين الطيب",
+    "code": "T5TLJ",
+    "image": "https://cdn.salla.sa/zordr/wbjiHfyUqJQA2KQzFxqcuHmfcyYHO925UlPG5VZ0.jpg",
+    "mainCategory": "المتاجر",
+    "subCategory": "العطور والعود",
+    "link": "https://mtjr.at/6b140af7tnc2m9",
+    "discount": "10%"
+  },
+  {
+    "name": "النورو لزيوت ومراتب المساج بأنواعه",
+    "code": "HHVLD",
+    "image": "https://cdn.salla.sa/nEaZEq/1f044832-c617-4d04-815a-f9260edfe95e-500x498.72773536896-FEK3TzZS0qdxL0sVZrmXHNTF5DhTn8TmDLsZ4EMt.jpg",
+    "mainCategory": "المتاجر",
+    "subCategory": "الديكور والاضاءه",
+    "link": "https://mtjr.at/6b140b1akg0jc7",
+    "discount": "10%"
+  },
+  {
+    "name": "متجر ڤوكسل - Voxel Goods",
+    "code": "QF2BE",
+    "image": "https://cdn.salla.sa/RAzyzE/1PK5TTrolVxcjzfbS8iMWKOsPjAoxxD2iRCHW1kv.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأزياء",
+    "link": "https://mtjr.at/6b140b3dtqxw8h",
+    "discount": "10%"
+  },
+  {
+    "name": "legendink1",
+    "code": "UQODV",
+    "image": "https://cdn.files.salla.network/theme/315623261/90ef7601-acf2-4cfa-b612-331dddf9a84f.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "آخرى",
+    "link": "https://mtjr.at/6b140b5fc5u7fz",
+    "discount": "5%"
   }
 ]
