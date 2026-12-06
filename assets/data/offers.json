@@ -2009,7 +2009,8 @@
     "image": "",
     "mainCategory": "الثيمات",
     "subCategory": "العطور والتجميل",
-    "link": "https://mtjr.at/6b154c1cz8kcwt"
+    "link": "https://mtjr.at/6b154c1cz8kcwt",
+    "discount": "40%"
   },
   {
     "name": "ثيم عالي",
@@ -2017,7 +2018,8 @@
     "image": "",
     "mainCategory": "الثيمات",
     "subCategory": "المنتجات الرقمية",
-    "link": "https://mtjr.at/6b154c20kbalzk"
+    "link": "https://mtjr.at/6b154c20kbalzk",
+    "discount": "30%"
   },
   {
     "name": "ثيم لوفيزا",
@@ -2025,7 +2027,8 @@
     "image": "https://salla-dev-portal.s3.eu-central-1.amazonaws.com/uploads/cSa90znan8EKl5lhVPKHnBwXZYHYrtPqz0Y14pq9.png",
     "mainCategory": "الثيمات",
     "subCategory": "المنزل والديكور",
-    "link": "https://mtjr.at/6b0cda187p88no"
+    "link": "https://mtjr.at/6b0cda187p88no",
+    "discount": "2%"
   },
   {
     "name": "ثيم خطوه",
@@ -2033,7 +2036,8 @@
     "image": "https://salla-dev-portal.s3.eu-central-1.amazonaws.com/uploads/kZ6dyIE9QyAMCdAyF2slNLTNl4memNsfXxB3Km4C.png",
     "mainCategory": "الثيمات",
     "subCategory": "الأزياء والعبايات",
-    "link": "https://mtjr.at/6b0cda1ahs3dph"
+    "link": "https://mtjr.at/6b0cda1ahs3dph",
+    "discount": "2%"
   },
   {
     "name": "ثيم جلامور",
@@ -2041,7 +2045,8 @@
     "image": "https://salla-dev-portal.s3.eu-central-1.amazonaws.com/uploads/riXgfOB3T5x1ZoskvI77zWXCLAbtEVTG5IJgjc7v.png",
     "mainCategory": "الثيمات",
     "subCategory": "الهدايا والإكسسوارات",
-    "link": "https://mtjr.at/6b0cda1ap9g1io"
+    "link": "https://mtjr.at/6b0cda1ap9g1io",
+    "discount": "2%"
   },
   {
     "name": "ثيم ريس",
@@ -2049,7 +2054,8 @@
     "image": "",
     "mainCategory": "الثيمات",
     "subCategory": "السيارات",
-    "link": "https://mtjr.at/6b0cda1b8nixcm"
+    "link": "https://mtjr.at/6b0cda1b8nixcm",
+    "discount": "2%"
   },
   {
     "name": "ثيم ريأكت",
@@ -23315,5 +23321,104 @@
     "subCategory": "العسل والتمور",
     "link": "https://mtjr.at/6b153fbfzyx7e0",
     "discount": "10%"
+  },
+  {
+    "name": "متجر كود",
+    "code": "M8FFK",
+    "image": "https://cdn.files.salla.network/other/1389272646/6d557f1b-5717-4032-b74f-853fb7d15cac-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "آخرى",
+    "link": "https://mtjr.at/6b154cd2vkb7dk",
+    "discount": "5%"
+  },
+  {
+    "name": "LUMIR BEAUTY | لومير بيوتي",
+    "code": "YWY7P",
+    "image": "https://cdn.files.salla.network/other/2012423147/51df9bdb-8f25-4309-bc38-78bcd0fc3f02-standard.jpeg",
+    "mainCategory": "المتاجر",
+    "subCategory": "العناية والتجميل",
+    "link": "https://mtjr.at/6aff8e9c1ocx52",
+    "discount": "2%"
+  },
+  {
+    "name": "أَسارير",
+    "code": "ZSM1D",
+    "image": "https://cdn.files.salla.network/theme/1520834955/b6a4fc52-63c5-484a-b54a-29c8d604ef45.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "العطور والعود",
+    "link": "https://mtjr.at/6b154ceappqfjl",
+    "discount": "10%"
+  },
+  {
+    "name": "Sea Ring",
+    "code": "F4Z9N",
+    "image": "https://cdn.salla.sa/GYrXQb/jM3QlIlHlCAYRYlUfGJwzv1khQzx3xl6Pgioh9CG.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "المجوهرات والاكسسوارات",
+    "link": "https://mtjr.at/6aff8ec378dlhb",
+    "discount": "5%"
+  },
+  {
+    "name": "جود الإحسان والأصاله",
+    "code": "AKNXR",
+    "image": "https://cdn.files.salla.network/theme/1003787441/3c70a205-4414-4913-a773-c712ef975340.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "العطور والعود",
+    "link": "https://mtjr.at/6aff8ed0gbcf6k",
+    "discount": "2%"
+  },
+  {
+    "name": "?ANOTHER",
+    "code": "F-NT1SG",
+    "image": "https://cdn.salla.sa/QdBRqN/stores/logos/xBzYHHbQZ1vAiYeWIfHbJwQf5KIy1ggH2qS1tPKf.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "القهوه والمحاصيل",
+    "link": "https://mtjr.at/4M1HKpO4uR",
+    "discount": "15%"
+  },
+  {
+    "name": "أثير النقاء | ATHEER ALNAQAA",
+    "code": "UMYBY",
+    "image": "https://cdn.files.salla.network/other/875705980/562d5980-61e6-49b3-a16e-f7b1a645ec3a-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "العناية والتجميل",
+    "link": "https://mtjr.at/6aff90dab09y1b",
+    "discount": "7%"
+  },
+  {
+    "name": "الحل",
+    "code": "SKDDG",
+    "image": "https://cdn.files.salla.network/other/1558329383/226d6b7c-b469-47c1-8af0-4f18f288be2e-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "العطور والعود",
+    "link": "https://mtjr.at/6aff9191kfpfki",
+    "discount": "2%"
+  },
+  {
+    "name": "عجوة ارض المدينة",
+    "code": "UYLGP",
+    "image": "https://cdn.files.salla.network/other/463262779/e0856740-6162-4b7a-ba27-8422be25d19d-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "العسل والتمور",
+    "link": "https://mtjr.at/6aff913frp92p9",
+    "discount": "1%"
+  },
+  {
+    "name": "Sielo Bianco",
+    "code": "IYJJQ",
+    "image": "https://cdn.salla.sa/vXawBp/Kd6FNXtvUsbTeFbsB1SSsjrevvSAQiS8nCRJYg0y.jpg",
+    "mainCategory": "المتاجر",
+    "subCategory": "العطور والعود",
+    "link": "https://mtjr.at/6aff8f92a0hyo7",
+    "discount": "10%"
+  },
+  {
+    "name": "شركة هلا تكس",
+    "code": "DRYBR",
+    "image": "https://cdn.files.salla.network/theme/1341740485/29ec7389-f78b-484f-8b9c-7841f9d7bee4-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأزياء",
+    "link": "https://mtjr.at/6aff8ffe5fcoa6",
+    "discount": "5%"
   }
 ]
