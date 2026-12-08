@@ -47,12 +47,12 @@
   },
   {
     "name": "متجر اسراركو",
-    "code": "F-SWOWL",
+    "code": "CQ1KL",
     "image": "https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=400,height=400,onerror=redirect,format=auto/DGdDlG/KJ1mZX10VAoPDgX7fHUvtzfqhKPXi1lL7cKlL4xl.png",
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
-    "stopped_on": "2026-11-21",
-    "stopped": true
+    "link": "https://mtjr.at/6b1791bfusbslp",
+    "discount": "10%"
   },
   {
     "name": "متجر العراب",
@@ -73,12 +73,12 @@
   },
   {
     "name": "منارة العود",
-    "code": "F-NX9IC",
+    "code": "OKMKO",
     "image": "https://cdn.allcouponat.com/ar/2026/01/31235556/Minaret-Aloud-promo-code-logo-png.png",
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
-    "stopped_on": "2026-11-21",
-    "stopped": true
+    "link": "https://mtjr.at/6b179257rt7f7r",
+    "discount": "5%"
   },
   {
     "name": "قمة زاوية الشفاء للذهب والمجوهرات",
@@ -87,7 +87,8 @@
     "mainCategory": "المتاجر",
     "subCategory": "المجوهرات والاكسسوارات",
     "stopped_on": "2026-11-21",
-    "stopped": true
+    "stopped": true,
+    "discount": "4%"
   },
   {
     "name": "كبسولات نباتيه",
@@ -671,13 +672,12 @@
   },
   {
     "name": "اتزماين",
-    "code": "F-K8R6L",
+    "code": "XXIQU",
     "image": "https://cdn.files.salla.network/other/1715944651/c2cafca0-6052-4fbb-bd99-5af9bd644aa3-original.webp",
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
-    "link": "https://mtjr.at/yIKm9hFnsn",
-    "stopped_on": "2026-11-21",
-    "stopped": true
+    "link": "https://mtjr.at/6b1791619tmwrk",
+    "discount": "5%"
   },
   {
     "name": "كنز by PurpleApps",
@@ -696,7 +696,8 @@
     "subCategory": "الديكور والاضاءه",
     "link": "https://mtjr.at/6aff91a2mvg8lb",
     "stopped_on": "2026-11-23",
-    "stopped": true
+    "stopped": true,
+    "discount": "10%"
   },
   {
     "name": "مساعد Ai",
@@ -814,7 +815,8 @@
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/6afff626e8haxf",
     "stopped_on": "2026-11-26",
-    "stopped": true
+    "stopped": true,
+    "discount": "10%"
   },
   {
     "name": "شريط أسعار الذهب",
@@ -883,13 +885,12 @@
   },
   {
     "name": "بخور عيده",
-    "code": "WGHPH",
+    "code": "VFUVK",
     "image": "https://cdn.salla.sa/ymdOx/0sDHPoc7vS7HmBiFUJ1750x7qn3hg2Tblj9725ay.jpg",
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
-    "link": "https://mtjr.at/6aff91a1x3xrak",
-    "stopped_on": "2026-11-25",
-    "stopped": true
+    "link": "https://mtjr.at/6b1791darzadrm",
+    "discount": "7%"
   },
   {
     "name": "واتساب ون",
@@ -997,13 +998,12 @@
   },
   {
     "name": "صيدليات اكسير",
-    "code": "4YBY0",
+    "code": "QM8QV",
     "image": "https://cdn.salla.sa/QeZox/vkMtuiaFQN7vF6sT1VNXutAlb59mRCUpHP43UNkJ.png",
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
-    "link": "https://mtjr.at/6afffb3c37oufc",
-    "stopped_on": "2026-11-25",
-    "stopped": true
+    "link": "https://mtjr.at/6b17921aaj9ud9",
+    "discount": "10%"
   },
   {
     "name": "ثيم ساجي",
@@ -1386,13 +1386,12 @@
   },
   {
     "name": "Banu | بانو",
-    "code": "F-ZKH9N",
+    "code": "TO1AP",
     "image": "https://cdn.salla.sa/RrKRy/AgooiKMTp9FqasVyKcjJKsuZC0Otya0s5HPEOy8o.png",
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
-    "link": "https://mtjr.at/HPFsc8G3wg",
-    "stopped_on": "2026-11-21",
-    "stopped": true
+    "link": "https://mtjr.at/6b179278xwhse7",
+    "discount": "10%"
   },
   {
     "name": "ثيم عظمة",
@@ -2335,7 +2334,8 @@
     "subCategory": "التعليم",
     "link": "https://mtjr.at/6b0176cci9nf1v",
     "stopped_on": "2026-11-25",
-    "stopped": true
+    "stopped": true,
+    "discount": "15%"
   },
   {
     "name": "Take Card",
@@ -4560,7 +4560,9 @@
     "mainCategory": "المتاجر",
     "subCategory": "المنتجات الرقميه والاشتراكات",
     "link": "https://mtjr.at/6b02f1e8y8eztv",
-    "discount": "3%"
+    "discount": "3%",
+    "stopped": true,
+    "stopped_on": "2026-12-08"
   },
   {
     "name": "شركة لارا السعودية",
@@ -5484,13 +5486,12 @@
   },
   {
     "name": "متجر رقعة",
-    "code": "T5QKD",
+    "code": "CNCUK",
     "image": "https://cdn.salla.sa/mQGomG/abTmG80QXQ6uZeo2srWv2r5JeFAG3hPJp8OXNMQG.png",
     "mainCategory": "المتاجر",
     "subCategory": "القهوه والمحاصيل",
-    "link": "https://mtjr.at/6aff8e57ogttiq",
-    "stopped_on": "2026-11-29",
-    "stopped": true
+    "link": "https://mtjr.at/6b17944a921tj5",
+    "discount": "10%"
   },
   {
     "name": "سموك فيب",
@@ -8245,14 +8246,12 @@
   },
   {
     "name": "mgsFlowers",
-    "code": "F-QZFLX",
+    "code": "KERQJ",
     "image": "https://cdn.salla.sa/rAWPxw/VMnV8ldz7e61GU3ngHFRU3SPtqY4aZmZQkuDikeh.jpg",
     "mainCategory": "المتاجر",
     "subCategory": "الهدايا والورود",
-    "link": "https://mtjr.at/6xUpOK0QbD",
-    "discount": "5%",
-    "stopped_on": "2026-11-30",
-    "stopped": true
+    "link": "https://mtjr.at/6b17946ebgh6yq",
+    "discount": "5%"
   },
   {
     "name": "مؤسسة بصمة وصال",
@@ -9794,14 +9793,12 @@
   },
   {
     "name": "عالم الأمومة",
-    "code": "F-7JJSX",
+    "code": "SPORH",
     "image": "https://cdn.salla.sa/rAmvRG/3SGRHjkmCHhmG2eVGxVzyI66BKiDIR6F0mkzfIZA.png",
     "mainCategory": "المتاجر",
     "subCategory": "المنتجات الرقميه والاشتراكات",
-    "link": "https://mtjr.at/b-lkfXCLcr",
-    "discount": "5%",
-    "stopped_on": "2026-11-30",
-    "stopped": true
+    "link": "https://mtjr.at/6b1794e559efjj",
+    "discount": "5%"
   },
   {
     "name": "اصل | ASL",
@@ -11923,7 +11920,9 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://fohalaood.com",
-    "discount": "15%"
+    "discount": "15%",
+    "stopped": true,
+    "stopped_on": "2026-12-08"
   },
   {
     "name": "AutoPro",
@@ -13296,14 +13295,12 @@
   },
   {
     "name": "سلتي 2030",
-    "code": "FA6BE",
+    "code": "N6WK3",
     "image": "https://cdn.salla.sa/owdeb/DeyrdETnQdc9GQ6UdFQ8YrDJuKnsfYTaR5EAigDc.png",
     "mainCategory": "المتاجر",
     "subCategory": "القهوه والمحاصيل",
-    "link": "https://mtjr.at/6aff9280jylb52",
-    "discount": "5%",
-    "stopped_on": "2026-12-01",
-    "stopped": true
+    "link": "https://mtjr.at/6b1796587b3uv2",
+    "discount": "5%"
   },
   {
     "name": "اكسير",
@@ -13316,14 +13313,12 @@
   },
   {
     "name": "كيه ديرما",
-    "code": "F-SLWZS",
+    "code": "2X55F",
     "image": "https://cdn.salla.sa/bRGnnz/i5qMbIuUP7IA7bFfgCtHSEcyGfO2yOa59kBnABd4.png",
     "mainCategory": "المتاجر",
     "subCategory": "العناية والتجميل",
-    "link": "https://mtjr.at/YqFWAdJP9O",
-    "discount": "8%",
-    "stopped_on": "2026-12-01",
-    "stopped": true
+    "link": "https://mtjr.at/6b17967au8si7u",
+    "discount": "8%"
   },
   {
     "name": "متجر فينترا لنك",
@@ -14812,14 +14807,12 @@
   },
   {
     "name": "إيرا",
-    "code": "FAPY4",
+    "code": "JXDPZ",
     "image": "https://cdn.files.salla.network/theme/1416005520/c61e5494-8690-488c-bb6a-7008724f8606.webp",
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
-    "link": "https://mtjr.at/6aff90e078dwd1",
-    "discount": "20%",
-    "stopped_on": "2026-12-05",
-    "stopped": true
+    "link": "https://mtjr.at/6b1796962ogx0j",
+    "discount": "20%"
   },
   {
     "name": "LYCRA",
@@ -16393,14 +16386,12 @@
   },
   {
     "name": "عبايات اريسا",
-    "code": "DCNSW",
+    "code": "MML1E",
     "image": "https://cdn.files.salla.network/other/25449379/c9dc46ba-1698-401e-8f1e-1c38ec1184d4-standard.png",
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
-    "link": "https://mtjr.at/6aff8ea21wg1at",
-    "discount": "15%",
-    "stopped_on": "2026-12-05",
-    "stopped": true
+    "link": "https://mtjr.at/6b1796eaz104tx",
+    "discount": "15%"
   },
   {
     "name": "AlJawharaBeauty",
@@ -16683,14 +16674,12 @@
   },
   {
     "name": "VELOURE",
-    "code": "F-627SN",
+    "code": "TFGFP",
     "image": "https://cdn.files.salla.network/theme/1869019699/b3313a38-22a1-4006-88a4-e34fabc05935_500x392.png",
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
-    "link": "https://mtjr.at/-8eRKGLcHW",
-    "discount": "10%",
-    "stopped_on": "2026-12-05",
-    "stopped": true
+    "link": "https://mtjr.at/6b17970afzb5v5",
+    "discount": "10%"
   },
   {
     "name": "حورية للدلكة السودانية",
@@ -23448,14 +23437,12 @@
   },
   {
     "name": "?ANOTHER",
-    "code": "F-NT1SG",
+    "code": "L9CSY",
     "image": "https://cdn.salla.sa/QdBRqN/stores/logos/xBzYHHbQZ1vAiYeWIfHbJwQf5KIy1ggH2qS1tPKf.png",
     "mainCategory": "المتاجر",
     "subCategory": "القهوه والمحاصيل",
-    "link": "https://mtjr.at/4M1HKpO4uR",
-    "discount": "15%",
-    "stopped_on": "2026-12-07",
-    "stopped": true
+    "link": "https://mtjr.at/6b179768v8tnwg",
+    "discount": "15%"
   },
   {
     "name": "بيجاد bijaad",
@@ -27186,5 +27173,93 @@
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/6aff9136c2vvg7",
     "discount": "1%"
+  },
+  {
+    "name": "شركة قمة زاوية الشفاء للذهب والمجوهرات",
+    "code": "ZYFQC",
+    "image": "https://cdn.salla.sa/wvABj/LsnsCyJ13qp3ucuFvSQy23Z6cwMJmvsSSPOFkLBv.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "المجوهرات والاكسسوارات",
+    "link": "https://mtjr.at/6b17913fjnen8y",
+    "discount": "4%"
+  },
+  {
+    "name": "فريسيا",
+    "code": "",
+    "image": "https://cdn.files.salla.network/other/721557510/e7c450b6-8380-4887-be21-9d10316492e3-original.webp",
+    "mainCategory": "المتاجر",
+    "subCategory": "العناية والتجميل",
+    "link": "https://mtjr.at/6b1793b3r6vlkz"
+  },
+  {
+    "name": "Mentality Stock",
+    "code": "",
+    "image": "https://cdn.salla.sa/KjgKnj/dgRoXOaemtYnwLSSkLNiPwYtuPLWI681yVQREBsK.jpg",
+    "mainCategory": "المتاجر",
+    "subCategory": "آخرى",
+    "link": "https://mtjr.at/6b1794c6xw8z2e"
+  },
+  {
+    "name": "مُهيّأ",
+    "code": "KIT7H",
+    "image": "https://cdn.salla.sa/WlVyNa/3i9OeE5Wja585NK32Vjzd7vr3xSAgUQdGSwNSCvz.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "الرياضة واللياقة",
+    "link": "https://mtjr.at/6b1797e74vzn6j",
+    "discount": "10%"
+  },
+  {
+    "name": "الجموح",
+    "code": "H7R4B",
+    "image": "https://cdn.salla.sa/KjjDGq/09drs2HNaJ2QwRGmNwNdZPSA7OmKTZ9IOVxjCy3y.jpg",
+    "mainCategory": "المتاجر",
+    "subCategory": "العناية والتجميل",
+    "link": "https://mtjr.at/6b179802fye4r9",
+    "discount": "5%"
+  },
+  {
+    "name": "قدح شوب",
+    "code": "ZHAKD",
+    "image": "https://cdn.salla.sa/NKwKaX/r75mnyJAF7ytIXUZeFrmUeSARNrvyoRR4tOr28DA.jpg",
+    "mainCategory": "المتاجر",
+    "subCategory": "القهوه والمحاصيل",
+    "link": "https://mtjr.at/6b17982786rz0l",
+    "discount": "7%"
+  },
+  {
+    "name": "ريف الطائف للحوم الطازجة",
+    "code": "N2GFU",
+    "image": "https://cdn.salla.sa/Kjrqrg/icWVSYJVJmGILcq3mknOB2Nw6uus9YNewigLU423.jpg",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأغذية",
+    "link": "https://mtjr.at/6b179846u61whz",
+    "discount": "5%"
+  },
+  {
+    "name": "VÉLINA BOUTIQUE",
+    "code": "GGHTG",
+    "image": "https://cdn.salla.sa/VqpwxQ/0EcHeNTukJcPHkBmZ0mFxhHR58D50AzhJ5YUhhKw.jpg",
+    "mainCategory": "المتاجر",
+    "subCategory": "الأزياء",
+    "link": "https://mtjr.at/6b179861pdnqfd",
+    "discount": "1%"
+  },
+  {
+    "name": "تصميم وابتكار",
+    "code": "J4KXC",
+    "image": "https://cdn.salla.sa/VqBoNK/aJkQPKEZI8n5HBkKtTe4ilwnJQuTcB4pOPU4GGMp.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "الديكور والاضاءه",
+    "link": "https://mtjr.at/6b179882d7qf23",
+    "discount": "10%"
+  },
+  {
+    "name": "منتجات الصخرة",
+    "code": "CZ27O",
+    "image": "https://cdn.salla.sa/XGDNq/yXb5M5xwmdXi5edjtmVNgtgBXvykEX9pfsvRurGi.png",
+    "mainCategory": "المتاجر",
+    "subCategory": "الهدايا والورود",
+    "link": "https://mtjr.at/6b17989euzfe4x",
+    "discount": "2%"
   }
 ]
