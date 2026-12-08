@@ -235,10 +235,13 @@
         // hide stores whose affiliate code is stopped: the live list is assets/data/offers.json (kept in step by sync_status.py)
         fetch('../../assets/data/offers.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (list) {
             var live = {};
-            list.forEach(function (o) { var c = String(o.code || '').toUpperCase(); live[c] = 1; live[c.replace(/^F-/, '')] = 1; });
+            var stop = {};
+            list.forEach(function (o) { var c = String(o.code || '').toUpperCase(); var m = o.stopped ? stop : live; m[c] = 1; m[c.replace(/^F-/, '')] = 1; });
             var ok = function (c) { c = String(c || '').toUpperCase().trim(); return live[c] || live[c.replace(/^F-/, '')]; };
-            document.querySelectorAll('article.store').forEach(function (a) { var b = a.querySelector('button.copy'); if (b && !ok(b.dataset.code)) a.style.display = 'none'; });
-            document.querySelectorAll('.quick tbody tr').forEach(function (tr) { var c = tr.querySelector('code'); if (c && !ok(c.textContent)) tr.style.display = 'none'; });
+            var off = function (c) { c = String(c || '').toUpperCase().trim(); return !ok(c) && (stop[c] || stop[c.replace(/^F-/, '')]); };
+            // stopped by Salla: stays grey and not copyable (owner 2026-12-08); not on the page at all: hidden
+            document.querySelectorAll('article.store').forEach(function (a) { var b = a.querySelector('button.copy'); if (!b || ok(b.dataset.code)) return; if (off(b.dataset.code)) { a.classList.add('is-stopped'); b.disabled = true; b.textContent = 'متوقف حاليًا'; } else a.style.display = 'none'; });
+            document.querySelectorAll('.quick tbody tr').forEach(function (tr) { var c = tr.querySelector('code'); if (!c || ok(c.textContent)) return; if (off(c.textContent)) tr.classList.add('is-stopped'); else tr.style.display = 'none'; });
         }).catch(function () {});
         document.addEventListener('click', function (e) {
             var b = e.target.closest('button.copy');

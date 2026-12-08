@@ -741,6 +741,67 @@ img {
     background: #00b894 !important;
 }
 
+/* Stopped coupon (Salla paused the store's opportunity): stays on the page, grey, not copyable,
+   back to normal by itself when Salla turns it on again (owner 2026-12-08) */
+.offer-card.is-stopped {
+    background: #f7f8fb;
+    border-top-color: #c3c7d4;
+    box-shadow: 0 2px 6px rgba(31, 40, 80, 0.06);
+    cursor: default;
+}
+.offer-card.is-stopped::before,
+.offer-card.is-stopped::after {
+    background: #c3c7d433;
+}
+.offer-card.is-stopped:hover {
+    transform: none;
+}
+.offer-card.is-stopped .app-logo img {
+    filter: grayscale(1);
+    opacity: 0.55;
+}
+.offer-card.is-stopped .app-name {
+    color: #66708c;
+}
+.offer-card.is-stopped .offer-code {
+    background: #eef0f4;
+    border-color: #c3c7d4;
+    gap: 8px;
+}
+.offers-grid .is-stopped .code {
+    color: #8a90a6;
+    text-decoration: line-through;
+    text-decoration-thickness: 1.5px;
+    user-select: none;
+}
+.stopped-tag {
+    flex: none;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: #e2e5ec;
+    color: #4a5270;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Articles: the same stopped look for a store block and its row in the quick table */
+article.store.is-stopped {
+    filter: grayscale(1);
+    opacity: 0.6;
+}
+article.store.is-stopped button.copy {
+    cursor: default;
+    pointer-events: none;
+}
+.quick tr.is-stopped td {
+    color: #8a90a6;
+}
+.quick tr.is-stopped code {
+    color: #8a90a6;
+    text-decoration: line-through;
+}
+
 /* Description */
 .offer-description {
     font-size: 13px;

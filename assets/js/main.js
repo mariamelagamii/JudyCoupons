@@ -62,7 +62,7 @@ function buildSubButtons() {
 
 // شارة الخصم جنب الاسم: النسبة بس (خصم 10%)، بدون الحد الأعلى (طلبها 2026-11-30)
 function badge(offer) {
-  if (!offer.discount || !offer.code) return "";
+  if (!offer.discount || !offer.code || offer.stopped) return "";
   return `<span class="disc-badge" title="خصم للعميل بالكود">خصم ${esc(offer.discount)}</span>`;
 }
 
@@ -71,6 +71,15 @@ function card(offer) {
   const img = offer.image
     ? `<img src="${esc(offer.image)}" alt="${esc(offer.name)}" loading="lazy" onerror="this.onerror=null;this.src='assets/images/salla-logo.svg'">`
     : `<img src="assets/images/salla-logo.svg" alt="${esc(offer.name)}" loading="lazy">`;
+  // كود وقفته سلة: يبقى ظاهر رمادي وما ينسخ، ويرجع طبيعي أول ما يتفعل (طلبها 2026-12-08: «خلى لونها رمادى… بلاش نحذف»)
+  if (offer.stopped) {
+    return `
+  <div class="offer-card is-stopped" aria-disabled="true" title="هالكود موقف حاليًا من المتجر، ويرجع هنا أول ما يتفعل">
+      <div class="app-logo">${img}</div>
+      <div class="app-name">${esc(offer.name)}</div>
+      <div class="offer-code">${offer.code ? `<span class="code">${esc(offer.code)}</span>` : ""}<span class="stopped-tag">متوقف حاليًا</span></div>
+  </div>`;
+  }
   const code = offer.code
     ? `<span class="code">${esc(offer.code)}</span>
        <button type="button" class="copy-btn" data-code="${esc(offer.code)}">نسخ</button>`
@@ -117,6 +126,8 @@ function filterData() {
     const q = searchText.toLowerCase();
     filtered = filtered.filter((o) => String(o.name || "").toLowerCase().includes(q));
   }
+  // الأكواد الموقفة تنزل آخر القائمة، والشغالة تبقى أول شي يشوفه العميل
+  filtered = [...filtered.filter((o) => !o.stopped), ...filtered.filter((o) => o.stopped)];
   displayOffers(filtered);
 }
 
