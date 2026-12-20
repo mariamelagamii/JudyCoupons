@@ -2271,6 +2271,62 @@
     "link": "https://mtjr.at/6b0cda22yusqqe"
   },
   {
+    "name": "ثيم إيتوبيكا",
+    "code": "F-URTKTPRQ",
+    "image": "https://cdn.portal.files.salla.network/uploads/eTh9hJ3iXJkfVEuW99mHowCdCuRDzPAMYU4RyFBr.png",
+    "mainCategory": "الثيمات",
+    "subCategory": "المنزل والديكور",
+    "link": "https://mtjr.at/6b27e8f0oqrvjy"
+  },
+  {
+    "name": "ثيم شيفرا",
+    "code": "F-4MGPGCCH",
+    "image": "https://cdn.portal.files.salla.network/uploads/g0WLaregY3boNb3QCtelBUAv5Wj1dua2Clhgi2l6.png",
+    "mainCategory": "الثيمات",
+    "subCategory": "الأزياء والعبايات",
+    "link": "https://mtjr.at/6b27e8ecql2fk1"
+  },
+  {
+    "name": "ثيم جلوي",
+    "code": "F-LVNZWATC",
+    "image": "https://cdn.portal.files.salla.network/uploads/616o0WFtT1j7cublv7EFKjfIhvaK08p9cLWwcqxZ.png",
+    "mainCategory": "الثيمات",
+    "subCategory": "العطور والتجميل",
+    "link": "https://mtjr.at/6b27e8ff0tbxup"
+  },
+  {
+    "name": "ثيم نيكستين",
+    "code": "F-BYKAEGCD",
+    "image": "https://cdn.portal.files.salla.network/uploads/zF4GPUK52sQVAe7ROQBJNOuyF9Ek3fqZirInH12j.png",
+    "mainCategory": "الثيمات",
+    "subCategory": "الإلكترونيات",
+    "link": "https://mtjr.at/6b27e8f6c5etnq"
+  },
+  {
+    "name": "ثيم ترف رياكت",
+    "code": "F-XSBS37UM",
+    "image": "https://cdn.portal.files.salla.network/uploads/qnhM6HMJRXJz2yCsdenxXWMVxu6QXERD7CqDmL8t.png",
+    "mainCategory": "الثيمات",
+    "subCategory": "متعدد الأنشطة",
+    "link": "https://mtjr.at/6b27e8e3orwjuh"
+  },
+  {
+    "name": "ثيم ايكونيك",
+    "code": "F-9IKLAT2Q",
+    "image": "https://cdn.portal.files.salla.network/uploads/MxC7EBYbRsqxAnitcApsfWVOMXQkPwFC4TIdOOfZ.png",
+    "mainCategory": "الثيمات",
+    "subCategory": "الهدايا والإكسسوارات",
+    "link": "https://mtjr.at/6b27e8fa3pczul"
+  },
+  {
+    "name": "ثيم ترف",
+    "code": "F-25W9ZAOH",
+    "image": "https://cdn.portal.files.salla.network/uploads/IaR5k4Fm9aoBzRSspHZ2kc3xem0PXlQWJBkcy1yx.png",
+    "mainCategory": "الثيمات",
+    "subCategory": "الأزياء والعبايات",
+    "link": "https://mtjr.at/6b27e8e76y85kx"
+  },
+  {
     "name": "ASSAF - Greatness or Nothing",
     "code": "LOJOK",
     "image": "https://cdn.files.salla.network/theme/935113581/bbad2df0-7f5f-4020-a4d7-f87f0f5b8767.webp",
@@ -2932,7 +2988,9 @@
     "mainCategory": "المتاجر",
     "subCategory": "الصحة والعيادات",
     "link": "https://mtjr.at/6aff91dfsv38ta",
-    "discount": "15%"
+    "discount": "15%",
+    "stopped": true,
+    "stopped_on": "2026-12-20"
   },
   {
     "name": "متجر ذكي",
@@ -3220,7 +3278,9 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/6aff92f7hzgh3p",
-    "discount": "10%"
+    "discount": "10%",
+    "stopped": true,
+    "stopped_on": "2026-12-20"
   },
   {
     "name": "متجر رائد",
@@ -4593,7 +4653,9 @@
     "mainCategory": "المتاجر",
     "subCategory": "الكترونيات",
     "link": "https://mtjr.at/6b02f1f22vcy9s",
-    "discount": "5%"
+    "discount": "5%",
+    "stopped": true,
+    "stopped_on": "2026-12-20"
   },
   {
     "name": "Rakla",
@@ -9262,7 +9324,9 @@
     "mainCategory": "المتاجر",
     "subCategory": "الصحة والعيادات",
     "link": "https://zad-maqrah.com",
-    "discount": "3%"
+    "discount": "3%",
+    "stopped": true,
+    "stopped_on": "2026-12-20"
   },
   {
     "name": "جاكوين - Jaqueen",
@@ -9766,7 +9830,9 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://mtjr.at/6b0d5503ra5q21",
-    "discount": "1%"
+    "discount": "1%",
+    "stopped": true,
+    "stopped_on": "2026-12-20"
   },
   {
     "name": "تمور الفرحان",
@@ -11919,7 +11985,9 @@
     "mainCategory": "المتاجر",
     "subCategory": "المجوهرات والاكسسوارات",
     "link": "https://mtjr.at/6aff90319on7uw",
-    "discount": "10%"
+    "discount": "10%",
+    "stopped": true,
+    "stopped_on": "2026-12-20"
   },
   {
     "name": "فوح العود الفاخر",
@@ -12108,7 +12176,9 @@
     "mainCategory": "المتاجر",
     "subCategory": "القهوه والمحاصيل",
     "link": "https://salla.sa/intend/250054165",
-    "discount": "10%"
+    "discount": "10%",
+    "stopped": true,
+    "stopped_on": "2026-12-20"
   },
   {
     "name": "جلابيات شرقية",
@@ -12245,9 +12315,7 @@
     "mainCategory": "المتاجر",
     "subCategory": "الديكور والاضاءه",
     "link": "https://mtjr.at/6aff913eujmsmh",
-    "discount": "10%",
-    "stopped": true,
-    "stopped_on": "2026-12-12"
+    "discount": "10%"
   },
   {
     "name": "فيلمن VELMEN",
@@ -12831,7 +12899,9 @@
     "mainCategory": "المتاجر",
     "subCategory": "العطور والعود",
     "link": "https://mtjr.at/6aff9139yazmt2",
-    "discount": "10%"
+    "discount": "10%",
+    "stopped": true,
+    "stopped_on": "2026-12-20"
   },
   {
     "name": "sensia.sa",
@@ -13362,7 +13432,9 @@
     "mainCategory": "المتاجر",
     "subCategory": "الصحة والعيادات",
     "link": "https://mtjr.at/6b0e7af6h44h7g",
-    "discount": "20%"
+    "discount": "20%",
+    "stopped": true,
+    "stopped_on": "2026-12-20"
   },
   {
     "name": "“StudyHubArabic”",
@@ -15418,7 +15490,9 @@
     "mainCategory": "المتاجر",
     "subCategory": "الأزياء",
     "link": "https://mtjr.at/6b0f28d790rms2",
-    "discount": "10%"
+    "discount": "10%",
+    "stopped": true,
+    "stopped_on": "2026-12-20"
   },
   {
     "name": "wowdigital",
@@ -15490,7 +15564,9 @@
     "mainCategory": "المتاجر",
     "subCategory": "السيارات",
     "link": "https://mtjr.at/6b0f29ecc4g6vj",
-    "discount": "10%"
+    "discount": "10%",
+    "stopped": true,
+    "stopped_on": "2026-12-20"
   },
   {
     "name": "Arovia brand",
@@ -26381,7 +26457,9 @@
     "mainCategory": "المتاجر",
     "subCategory": "السيارات",
     "link": "https://mtjr.at/6b16a70dfcllbs",
-    "discount": "7%"
+    "discount": "7%",
+    "stopped": true,
+    "stopped_on": "2026-12-20"
   },
   {
     "name": "متجر أجهزة",
@@ -27342,7 +27420,9 @@
     "mainCategory": "المتاجر",
     "subCategory": "الديكور والاضاءه",
     "link": "https://mtjr.at/6b17b8dbjlbjw4",
-    "discount": "20%"
+    "discount": "20%",
+    "stopped": true,
+    "stopped_on": "2026-12-20"
   },
   {
     "name": "ID Beauty",
@@ -27387,7 +27467,9 @@
     "mainCategory": "المتاجر",
     "subCategory": "المنتجات الرقميه والاشتراكات",
     "link": "https://mtjr.at/6b17b9a844drgg",
-    "discount": "15%"
+    "discount": "15%",
+    "stopped": true,
+    "stopped_on": "2026-12-20"
   },
   {
     "name": "The Pink Spa",
@@ -31965,7 +32047,9 @@
     "mainCategory": "المتاجر",
     "subCategory": "آخرى",
     "link": "https://salla.sa/intend/1226740140",
-    "discount": "10 ريال"
+    "discount": "10 ريال",
+    "stopped": true,
+    "stopped_on": "2026-12-20"
   },
   {
     "name": "الخليج العربي",
