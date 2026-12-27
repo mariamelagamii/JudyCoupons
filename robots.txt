@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://coupons.judymarketing.com/sitemap.xml
+Sitemap: https://coupons.judymarketing.com/sitemap-stores.xml
